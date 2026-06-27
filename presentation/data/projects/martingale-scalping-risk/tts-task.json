@@ -1,0 +1,327 @@
+{
+  "projectId": "martingale-scalping-risk",
+  "provider": "MiniMax",
+  "model": "speech-2.8-hd",
+  "voiceId": "audiobook_male_1",
+  "mode": "per-cue",
+  "pauseMs": 180,
+  "cueCount": 35,
+  "totalDuration": 135.018,
+  "createdAt": "2026-06-22T07:08:38.885Z",
+  "runHash": "a7d32800406a4c9c445f04b0bf4c9442ababfedcb86e03b9efd334f4a9a95d29",
+  "apiKeyStored": false,
+  "taskTokenStored": false,
+  "tasks": [
+    {
+      "index": 0,
+      "chapter": 0,
+      "step": 0,
+      "taskId": "411879666676127",
+      "fileId": "411879666676127",
+      "status": "Success",
+      "usageCharacters": 35,
+      "createdAt": "2026-06-22T06:43:53.601Z",
+      "completedAt": "2026-06-22T06:45:51.351Z",
+      "retrievedAt": "2026-06-22T06:45:52.785Z"
+    },
+    {
+      "index": 1,
+      "chapter": 0,
+      "step": 1,
+      "taskId": "411874320413115",
+      "fileId": "411874320413115",
+      "status": "Success",
+      "usageCharacters": 33,
+      "createdAt": "2026-06-22T06:43:53.576Z",
+      "completedAt": "2026-06-22T06:45:31.790Z",
+      "retrievedAt": "2026-06-22T06:45:33.486Z"
+    },
+    {
+      "index": 2,
+      "chapter": 0,
+      "step": 2,
+      "taskId": "411874582221108",
+      "fileId": "411874582221108",
+      "status": "Success",
+      "usageCharacters": 28,
+      "createdAt": "2026-06-22T06:43:53.586Z",
+      "completedAt": "2026-06-22T06:45:40.200Z",
+      "retrievedAt": "2026-06-22T06:45:41.585Z"
+    },
+    {
+      "index": 3,
+      "chapter": 0,
+      "step": 3,
+      "taskId": "411872686059966",
+      "fileId": "411872686059966",
+      "status": "Success",
+      "usageCharacters": 35,
+      "createdAt": "2026-06-22T06:43:53.608Z",
+      "completedAt": "2026-06-22T06:45:58.608Z",
+      "retrievedAt": "2026-06-22T06:45:59.548Z"
+    },
+    {
+      "index": 4,
+      "chapter": 0,
+      "step": 4,
+      "taskId": "411884435976452",
+      "fileId": "411884435976452",
+      "status": "Success",
+      "usageCharacters": 34,
+      "createdAt": "2026-06-22T06:43:53.592Z",
+      "completedAt": "2026-06-22T06:45:51.876Z",
+      "retrievedAt": "2026-06-22T06:45:52.968Z"
+    },
+    {
+      "index": 5,
+      "chapter": 1,
+      "step": 0,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.958Z"
+    },
+    {
+      "index": 6,
+      "chapter": 1,
+      "step": 1,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 7,
+      "chapter": 1,
+      "step": 2,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 8,
+      "chapter": 1,
+      "step": 3,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 9,
+      "chapter": 1,
+      "step": 4,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 10,
+      "chapter": 1,
+      "step": 5,
+      "taskId": "411882842697995",
+      "fileId": "411882842697995",
+      "status": "Success",
+      "usageCharacters": 23,
+      "createdAt": "2026-06-22T06:43:54.075Z",
+      "completedAt": "2026-06-22T06:44:33.587Z",
+      "retrievedAt": "2026-06-22T06:44:34.450Z"
+    },
+    {
+      "index": 11,
+      "chapter": 2,
+      "step": 0,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 12,
+      "chapter": 2,
+      "step": 1,
+      "taskId": "411875165266224",
+      "fileId": "411875165266224",
+      "status": "Success",
+      "usageCharacters": 31,
+      "createdAt": "2026-06-22T06:43:54.091Z",
+      "completedAt": "2026-06-22T06:44:24.199Z",
+      "retrievedAt": "2026-06-22T06:44:25.196Z"
+    },
+    {
+      "index": 13,
+      "chapter": 2,
+      "step": 2,
+      "taskId": "411882516791694",
+      "fileId": "411882516791694",
+      "status": "Success",
+      "usageCharacters": 27,
+      "createdAt": "2026-06-22T06:43:54.095Z",
+      "completedAt": "2026-06-22T06:44:14.369Z",
+      "retrievedAt": "2026-06-22T06:44:15.297Z"
+    },
+    {
+      "index": 14,
+      "chapter": 2,
+      "step": 3,
+      "taskId": "411881273217308",
+      "fileId": "411881273217308",
+      "status": "Success",
+      "usageCharacters": 33,
+      "createdAt": "2026-06-22T06:43:54.085Z",
+      "completedAt": "2026-06-22T06:44:08.202Z",
+      "retrievedAt": "2026-06-22T06:44:09.431Z"
+    },
+    {
+      "index": 15,
+      "chapter": 2,
+      "step": 4,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 16,
+      "chapter": 2,
+      "step": 5,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 17,
+      "chapter": 2,
+      "step": 6,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 18,
+      "chapter": 3,
+      "step": 0,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 19,
+      "chapter": 3,
+      "step": 1,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 20,
+      "chapter": 3,
+      "step": 2,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 21,
+      "chapter": 3,
+      "step": 3,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 22,
+      "chapter": 3,
+      "step": 4,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 23,
+      "chapter": 3,
+      "step": 5,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 24,
+      "chapter": 4,
+      "step": 0,
+      "taskId": "411878940074284",
+      "fileId": "411878940074284",
+      "status": "Success",
+      "usageCharacters": 34,
+      "createdAt": "2026-06-22T06:43:54.155Z",
+      "completedAt": "2026-06-22T06:44:08.475Z",
+      "retrievedAt": "2026-06-22T06:44:09.757Z"
+    },
+    {
+      "index": 25,
+      "chapter": 4,
+      "step": 1,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 26,
+      "chapter": 4,
+      "step": 2,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 27,
+      "chapter": 4,
+      "step": 3,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 28,
+      "chapter": 4,
+      "step": 4,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 29,
+      "chapter": 5,
+      "step": 0,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 30,
+      "chapter": 5,
+      "step": 1,
+      "taskId": "411879014887832",
+      "fileId": "411879014887832",
+      "status": "Success",
+      "usageCharacters": 35,
+      "createdAt": "2026-06-22T06:43:54.623Z",
+      "completedAt": "2026-06-22T06:46:18.842Z",
+      "retrievedAt": "2026-06-22T06:46:19.846Z"
+    },
+    {
+      "index": 31,
+      "chapter": 5,
+      "step": 2,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 32,
+      "chapter": 5,
+      "step": 3,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 33,
+      "chapter": 5,
+      "step": 4,
+      "status": "Success",
+      "retrievedAt": "2026-06-22T06:43:52.959Z"
+    },
+    {
+      "index": 34,
+      "chapter": 5,
+      "step": 5,
+      "taskId": "411885785534758",
+      "fileId": "411885785534758",
+      "status": "Success",
+      "usageCharacters": 25,
+      "createdAt": "2026-06-22T07:07:00.195Z",
+      "completedAt": "2026-06-22T07:08:32.371Z",
+      "retrievedAt": "2026-06-22T07:08:32.948Z"
+    }
+  ],
+  "outputs": [
+    "public/generated/martingale-scalping-risk/narration.mp3",
+    "public/generated/martingale-scalping-risk/storyboard.vtt",
+    "public/generated/martingale-scalping-risk/timeline.json",
+    "public/generated/martingale-scalping-risk/timeline.csv"
+  ]
+}

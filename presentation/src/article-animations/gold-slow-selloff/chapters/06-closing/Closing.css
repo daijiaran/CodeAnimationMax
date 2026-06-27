@@ -1,0 +1,331 @@
+.gss-cl-scene {
+  color: var(--text);
+  background: var(--surface-3);
+  overflow: hidden;
+}
+
+.gss-cl-outer-copy {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  gap: 120px;
+  padding: 0 30px;
+  color: var(--text);
+  font-family: var(--font-display-en);
+  font-size: 126px;
+  font-style: italic;
+  line-height: 0.8;
+  letter-spacing: 0;
+  opacity: 0.04;
+  pointer-events: none;
+}
+
+.gss-cl-outer-copy span:nth-child(2) {
+  text-align: right;
+}
+
+.gss-cl-core {
+  position: absolute;
+  left: var(--content-window-x, 60px);
+  top: var(--content-window-y, 320px);
+  width: var(--content-window-width, 960px);
+  height: var(--content-window-height, 1280px);
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 16px;
+  padding: 40px 46px 44px;
+  background: var(--surface);
+  border-top: var(--bw-4) solid var(--text);
+  border-bottom: var(--bw-4) solid var(--text);
+}
+
+.gss-cl-masthead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 20px;
+  font-family: var(--font-mono);
+  letter-spacing: 0;
+}
+
+.gss-cl-brand {
+  font-family: var(--font-display-en);
+  font-size: 28px;
+  font-style: italic;
+}
+
+.gss-cl-issue {
+  color: var(--text-mute);
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.gss-cl-rule {
+  margin: 0;
+}
+
+.gss-cl-body {
+  min-height: 0;
+  display: grid;
+  grid-template-rows: 270px auto 1fr;
+  gap: 16px;
+}
+
+.gss-cl-chart {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 0.72fr 1.28fr;
+  gap: 14px;
+  padding: 16px;
+  border-top: var(--bw-4) solid var(--rule);
+  background: var(--surface-2);
+}
+
+.gss-cl-candle {
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 10px;
+  padding: 14px;
+  border: var(--rule-w) var(--rule-style) var(--rule);
+  background: var(--surface);
+}
+
+.gss-cl-candle strong {
+  font-size: 22px;
+  line-height: 1.12;
+  letter-spacing: 0;
+  text-align: center;
+}
+
+.gss-cl-candle-crash i {
+  justify-self: center;
+  align-self: center;
+  width: 62px;
+  height: 162px;
+  background: var(--accent);
+  box-shadow:
+    0 -38px 0 var(--text),
+    0 38px 0 var(--text);
+  transform-origin: top center;
+  animation: gss-cl-candle-drop 850ms var(--ease-quart) both;
+}
+
+.gss-cl-candle-grind svg {
+  width: 100%;
+  height: 168px;
+  align-self: center;
+}
+
+.gss-cl-grid,
+.gss-cl-grind-line,
+.gss-cl-hope-line {
+  fill: none;
+}
+
+.gss-cl-grid {
+  stroke: var(--rule);
+  stroke-width: 1;
+  opacity: 0.45;
+}
+
+.gss-cl-grind-line {
+  stroke: var(--accent);
+  stroke-width: 9;
+  stroke-linecap: square;
+  stroke-dasharray: 520;
+  stroke-dashoffset: 520;
+  animation: gss-cl-grind-draw 1100ms var(--ease-quart) forwards;
+}
+
+.gss-cl-hope-line {
+  stroke: var(--text);
+  stroke-width: 5;
+  stroke-dasharray: 430;
+  stroke-dashoffset: 430;
+  opacity: 0;
+  transition:
+    stroke-dashoffset 900ms var(--ease-quart),
+    opacity 650ms var(--ease-quart);
+}
+
+.gss-cl-hope-line.is-visible {
+  stroke-dashoffset: 0;
+  opacity: 0.62;
+}
+
+.gss-cl-quote {
+  display: grid;
+  gap: 14px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(24px);
+  transition:
+    opacity 700ms var(--ease-quart),
+    transform 700ms var(--ease-quart),
+    visibility 0s linear 700ms;
+}
+
+.gss-cl-quote.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  transition-delay: 0s;
+}
+
+.gss-cl-quote h1 {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-size: 60px;
+  line-height: 1.06;
+  letter-spacing: 0;
+}
+
+.gss-cl-quote h1 span {
+  display: block;
+  color: var(--accent);
+}
+
+.gss-cl-quote p {
+  margin: 0;
+  padding-left: 22px;
+  border-left: var(--bw-4) solid var(--accent);
+  color: var(--text);
+  font-family: var(--font-display-cn);
+  font-size: 34px;
+  font-weight: 900;
+  line-height: 1.16;
+  letter-spacing: 0;
+}
+
+.gss-cl-risk {
+  min-height: 0;
+  align-self: end;
+  display: grid;
+  gap: 10px;
+  padding: 16px 20px;
+  border-top: var(--bw-4) solid var(--rule);
+  background: var(--surface-2);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(22px);
+  transition:
+    opacity 650ms var(--ease-quart),
+    transform 650ms var(--ease-quart),
+    border-color 650ms var(--ease-quart),
+    visibility 0s linear 650ms;
+}
+
+.gss-cl-risk.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  border-top-color: var(--accent);
+  transition-delay: 0s;
+}
+
+.gss-cl-risk-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: baseline;
+  padding-bottom: 8px;
+  border-bottom: var(--rule-w) var(--rule-style) var(--rule);
+}
+
+.gss-cl-risk-head strong {
+  font-size: 25px;
+  line-height: 1.1;
+}
+
+.gss-cl-risk-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.gss-cl-risk-grid span {
+  min-height: 48px;
+  display: grid;
+  place-items: center;
+  padding: 0 12px;
+  border-top: var(--rule-w) var(--rule-style) var(--rule);
+  color: var(--text-faint);
+  font-family: var(--font-body);
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-align: center;
+  opacity: 0.46;
+  transition:
+    opacity 560ms var(--ease-quart),
+    color 560ms var(--ease-quart),
+    background 560ms var(--ease-quart),
+    border-color 560ms var(--ease-quart);
+}
+
+.gss-cl-risk-grid span.is-lit {
+  opacity: 1;
+  color: var(--text);
+  border-top-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.gss-cl-disclaimer {
+  min-height: 104px;
+  display: grid;
+  gap: 8px;
+  align-content: center;
+  margin-bottom: 126px;
+  padding: 16px 22px;
+  border-left: var(--bw-4) solid var(--accent);
+  background: var(--surface-3);
+  opacity: 0;
+  visibility: hidden;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    scale(var(--collision-scale));
+  transform-origin: var(--collision-origin, bottom center);
+  transition:
+    opacity 650ms var(--ease-quart),
+    visibility 0s linear 650ms;
+}
+
+.gss-cl-disclaimer.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+.gss-cl-disclaimer strong {
+  color: var(--text);
+  font-size: 23px;
+  line-height: 1.26;
+  letter-spacing: 0;
+}
+
+.gss-cl-step-2 .gss-cl-body {
+  grid-template-rows: auto 1fr;
+}
+
+.gss-cl-step-2 .gss-cl-chart {
+  display: none;
+}
+
+@keyframes gss-cl-candle-drop {
+  from {
+    transform: scaleY(0.08);
+    opacity: 0.2;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+@keyframes gss-cl-grind-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}

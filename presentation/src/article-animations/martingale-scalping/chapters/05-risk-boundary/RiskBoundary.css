@@ -1,0 +1,188 @@
+.rb-scene {
+  color: var(--text);
+}
+
+.rb-head {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 44px;
+  align-items: baseline;
+  padding-bottom: 28px;
+  border-bottom: var(--rule-w) var(--rule-style) var(--rule);
+}
+
+.rb-title {
+  margin: 0;
+  font-size: 76px;
+  line-height: 1.08;
+}
+
+.rb-layout {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 34px;
+  align-items: center;
+}
+
+.rb-balance {
+  min-height: 570px;
+  padding: 38px;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 30px;
+}
+
+.rb-scale {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.rb-small-wins {
+  display: grid;
+  gap: 14px;
+  align-content: center;
+}
+
+.rb-small-wins span {
+  color: var(--text-mute);
+  font-family: var(--font-mono);
+  font-size: 15px;
+  letter-spacing: 0;
+}
+
+.rb-small-wins i {
+  height: 34px;
+  background: var(--surface-3);
+  border: var(--rule-w) var(--rule-style) var(--rule);
+}
+
+.rb-big-loss {
+  min-height: 310px;
+  display: grid;
+  align-content: center;
+  gap: 16px;
+  padding: 34px;
+  background: var(--accent);
+  color: var(--surface);
+  opacity: 0;
+  transform: translateX(28px);
+  transition:
+    opacity 700ms var(--ease-quart),
+    transform 700ms var(--ease-quart);
+}
+
+.rb-big-loss.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.rb-big-loss strong {
+  font-size: 48px;
+  line-height: 1.08;
+}
+
+.rb-big-loss span {
+  font-family: var(--font-body);
+  font-size: 28px;
+  line-height: 1.35;
+}
+
+.rb-controls {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.rb-control {
+  min-height: 208px;
+  padding: 28px;
+  display: grid;
+  align-content: space-between;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 650ms var(--ease-quart),
+    transform 650ms var(--ease-quart);
+}
+
+.rb-control.is-visible {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.rb-control span {
+  color: var(--text-mute);
+  font-family: var(--font-mono);
+  font-size: 15px;
+  letter-spacing: 0;
+}
+
+.rb-control strong {
+  color: var(--text);
+  font-size: 34px;
+  line-height: 1.18;
+}
+
+.rb-costs {
+  position: absolute;
+  left: 100px;
+  right: 100px;
+  bottom: 304px;
+  display: grid;
+  grid-template-columns: 280px repeat(3, 1fr);
+  gap: 14px;
+  align-items: center;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 650ms var(--ease-quart);
+}
+
+.rb-costs.is-visible {
+  visibility: visible;
+  opacity: 1;
+}
+
+.rb-costs strong {
+  min-height: 66px;
+  display: grid;
+  place-items: center;
+  background: var(--surface-2);
+  border-top: var(--rule-w) var(--rule-style) var(--rule);
+  color: var(--accent);
+  font-size: 28px;
+}
+
+.rb-close {
+  position: absolute;
+  left: 100px;
+  right: 100px;
+  bottom: var(--subtitle-safe-bottom);
+  padding-top: 24px;
+  border-top: var(--rule-w) var(--rule-style) var(--rule);
+  color: var(--accent);
+  font-size: 52px;
+  font-weight: 800;
+  visibility: hidden;
+  opacity: 0;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(24px)
+    scale(var(--collision-scale));
+  transform-origin: var(--collision-origin, bottom center);
+  transition: opacity 700ms var(--ease-quart);
+}
+
+.rb-close.is-visible {
+  visibility: visible;
+  opacity: 1;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(0)
+    scale(var(--collision-scale));
+}

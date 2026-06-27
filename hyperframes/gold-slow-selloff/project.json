@@ -1,0 +1,23 @@
+{
+  "projectId": "gold-slow-selloff",
+  "layoutProfile": "mobile_video",
+  "sourceTimeline": "assets/timeline.json",
+  "sourceNarration": "assets/narration.mp3",
+  "totalDuration": 100.391,
+  "cueCount": 45,
+  "chapterCount": 6,
+  "hyperframes": {
+    "width": 1080,
+    "height": 1920,
+    "contentWindow": {
+      "x": 60,
+      "y": 272,
+      "width": 960,
+      "height": 1280,
+      "aspectRatio": "3:4"
+    },
+    "audioTrackIndex": 10,
+    "sceneTrackIndex": 1,
+    "captionTrackIndex": 20
+  }
+}

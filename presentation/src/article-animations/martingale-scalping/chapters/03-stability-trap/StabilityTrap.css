@@ -1,0 +1,236 @@
+.st-scene {
+  color: var(--text);
+}
+
+.st-head {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 44px;
+  align-items: baseline;
+  padding-bottom: 28px;
+  border-bottom: var(--rule-w) var(--rule-style) var(--rule);
+}
+
+.st-title {
+  margin: 0;
+  font-size: 84px;
+  line-height: 1.02;
+}
+
+.st-main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 34px;
+  align-items: center;
+}
+
+.st-chart {
+  min-height: 570px;
+  padding: 38px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.st-chart-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.st-chart-top strong {
+  color: var(--accent);
+  font-size: 44px;
+}
+
+.st-path {
+  position: relative;
+  height: 310px;
+  border-left: var(--rule-w) var(--rule-style) var(--rule);
+  border-bottom: var(--rule-w) var(--rule-style) var(--rule);
+}
+
+.st-drop {
+  position: absolute;
+  left: 50px;
+  top: 24px;
+  width: 570px;
+  height: 210px;
+  border-left: 7px solid var(--text);
+  border-bottom: 7px solid var(--text);
+  transform: skewX(-26deg);
+  transform-origin: left top;
+}
+
+.st-rebound,
+.st-extra-drop {
+  position: absolute;
+  min-width: 180px;
+  min-height: 52px;
+  display: grid;
+  place-items: center;
+  padding: 0 18px;
+  background: var(--accent);
+  color: var(--surface);
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 700;
+  opacity: 0;
+  transition:
+    opacity 700ms var(--ease-quart),
+    transform 700ms var(--ease-quart);
+}
+
+.st-rebound {
+  right: 120px;
+  bottom: 84px;
+  transform: translate(-40px, 30px);
+}
+
+.st-rebound.is-visible {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+.st-extra-drop {
+  right: 42px;
+  bottom: 18px;
+  background: var(--text);
+  transform: translateY(-30px);
+}
+
+.st-extra-drop.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.st-chart-note {
+  margin: 0;
+  color: var(--text-2);
+  font-family: var(--font-body);
+  font-size: 28px;
+  line-height: 1.45;
+}
+
+.st-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.st-metric {
+  min-height: 238px;
+  padding: 26px;
+  display: grid;
+  align-content: space-between;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 650ms var(--ease-quart),
+    transform 650ms var(--ease-quart);
+}
+
+.st-metric.is-visible {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.st-metric strong {
+  color: var(--accent);
+  font-size: 88px;
+}
+
+.st-metric span:last-child {
+  color: var(--text-2);
+  font-family: var(--font-body);
+  font-size: 24px;
+}
+
+.st-risk {
+  position: absolute;
+  right: 100px;
+  bottom: 204px;
+  width: 560px;
+  padding: 24px 28px;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 650ms var(--ease-quart),
+    transform 650ms var(--ease-quart);
+}
+
+.st-risk.is-visible {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.st-risk strong {
+  display: block;
+  margin-top: 10px;
+  color: var(--accent);
+  font-size: 42px;
+}
+
+.st-frictions {
+  position: absolute;
+  left: 100px;
+  right: 100px;
+  bottom: 312px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 650ms var(--ease-quart);
+}
+
+.st-frictions.is-visible {
+  visibility: visible;
+  opacity: 1;
+}
+
+.st-frictions span {
+  min-height: 62px;
+  display: grid;
+  place-items: center;
+  border-top: var(--rule-w) var(--rule-style) var(--rule);
+  background: var(--surface-2);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.st-close {
+  position: absolute;
+  left: 100px;
+  right: 100px;
+  bottom: var(--subtitle-safe-bottom);
+  padding-top: 24px;
+  border-top: var(--rule-w) var(--rule-style) var(--rule);
+  color: var(--accent);
+  font-size: 50px;
+  font-weight: 800;
+  visibility: hidden;
+  opacity: 0;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(24px)
+    scale(var(--collision-scale));
+  transform-origin: var(--collision-origin, bottom center);
+  transition: opacity 700ms var(--ease-quart);
+}
+
+.st-close.is-visible {
+  visibility: visible;
+  opacity: 1;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(0)
+    scale(var(--collision-scale));
+}

@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeanimationmax.local/agent-harness/task.schema.json",
+  "title": "Agent Harness Task",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "taskId",
+    "kind",
+    "projectId",
+    "themeId",
+    "layoutProfile",
+    "source",
+    "narration",
+    "execution",
+    "gates",
+    "policy",
+    "successMetrics"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "taskId": { "type": "string", "minLength": 3 },
+    "kind": { "const": "article_to_hyperframes_video" },
+    "projectId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{1,71}$"
+    },
+    "themeId": { "type": "string", "minLength": 1 },
+    "layoutProfile": {
+      "enum": ["desktop_video", "mobile_video", "web_only"]
+    },
+    "source": {
+      "type": "object",
+      "required": ["articleFile"],
+      "additionalProperties": true,
+      "properties": {
+        "articleFile": { "type": "string", "minLength": 1 },
+        "scriptFile": { "type": "string" },
+        "outlineFile": { "type": "string" },
+        "cuesFile": { "type": "string" }
+      }
+    },
+    "paths": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "contentDir": { "type": "string" },
+        "hyperframesDir": { "type": "string" },
+        "reviewerResultsDir": { "type": "string" }
+      }
+    },
+    "narration": {
+      "type": "object",
+      "required": ["provider", "speed", "allowRealMiniMax"],
+      "additionalProperties": true,
+      "properties": {
+        "provider": { "enum": ["minimax", "MiniMax"] },
+        "speed": { "type": "number", "exclusiveMinimum": 0 },
+        "allowSkipDubbing": { "type": "boolean" },
+        "allowRealMiniMax": { "type": "boolean", "default": false },
+        "expectedMode": { "type": "string" }
+      }
+    },
+    "execution": {
+      "type": "object",
+      "required": ["reviewMode", "offlineMode", "fixtureMode"],
+      "additionalProperties": true,
+      "properties": {
+        "reviewMode": { "enum": ["manual", "external_agent", "fixture_only"] },
+        "offlineMode": { "type": "boolean" },
+        "fixtureMode": {
+          "enum": ["schema_only", "committed_offline", "workspace_fixture", "real_full_e2e"]
+        },
+        "dryRun": { "type": "boolean" }
+      }
+    },
+    "gates": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "task_schema",
+          "cue",
+          "script_outline",
+          "bridge",
+          "minimax_evidence",
+          "reviewer",
+          "policy",
+          "regression"
+        ]
+      }
+    },
+    "policy": { "type": "string", "minLength": 1 },
+    "successMetrics": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "maxCueVisibleChars": { "type": "integer", "minimum": 1 },
+        "requireMiniMaxEvidence": { "type": "boolean" },
+        "requireReviewerPass": { "type": "boolean" },
+        "requireBridgePass": { "type": "boolean" },
+        "expectedCueCount": { "type": "integer", "minimum": 1 },
+        "expectedTotalDurationSeconds": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    }
+  }
+}

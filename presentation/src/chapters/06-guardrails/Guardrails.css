@@ -1,0 +1,131 @@
+.gr-scene {
+  color: var(--text);
+}
+
+.gr-head {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 42px;
+  align-items: baseline;
+  padding-bottom: 26px;
+  border-bottom: var(--rule-w) var(--rule-style) var(--rule);
+}
+
+.gr-title {
+  margin: 0;
+  font-size: 78px;
+  line-height: 1.06;
+}
+
+.gr-layout {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 0.92fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.gr-cards {
+  display: grid;
+  gap: 20px;
+}
+
+.gr-card {
+  min-height: 162px;
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 28px;
+  align-items: center;
+  padding: 28px 32px;
+}
+
+.gr-number {
+  font-size: 96px;
+  color: var(--accent);
+}
+
+.gr-card h3 {
+  margin: 0;
+  font-size: 40px;
+}
+
+.gr-card p {
+  margin: 10px 0 0;
+  font-family: var(--font-body);
+  color: var(--text-2);
+  font-size: 26px;
+  line-height: 1.4;
+}
+
+.gr-routes {
+  padding: 38px;
+  opacity: 0;
+  transform: translateX(36px);
+  transition:
+    opacity 700ms var(--ease-quart),
+    transform 700ms var(--ease-quart);
+}
+
+.gr-routes.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.gr-routes h3 {
+  margin: 18px 0 32px;
+  font-size: 50px;
+  line-height: 1.05;
+}
+
+.gr-route-list {
+  display: grid;
+  gap: 18px;
+}
+
+.gr-route {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 22px;
+  align-items: center;
+  padding: 20px 0;
+  border-top: var(--rule-w) var(--rule-style) var(--rule);
+}
+
+.gr-route strong {
+  color: var(--accent);
+  font-size: 32px;
+}
+
+.gr-route span {
+  font-family: var(--font-body);
+  font-size: 30px;
+  color: var(--text-2);
+}
+
+.gr-close {
+  justify-content: center;
+}
+
+.gr-final {
+  margin: 28px 0 0;
+  max-width: 1420px;
+  font-size: 96px;
+  line-height: 1.08;
+}
+
+.gr-final span {
+  display: block;
+  margin-top: 18px;
+  color: var(--accent);
+}
+
+.gr-close p {
+  width: 900px;
+  margin: 42px 0 0;
+  padding-top: 24px;
+  border-top: var(--rule-w) var(--rule-style) var(--rule);
+  font-family: var(--font-body);
+  color: var(--text-2);
+  font-size: 34px;
+  line-height: 1.45;
+}

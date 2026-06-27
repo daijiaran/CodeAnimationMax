@@ -1,0 +1,328 @@
+.msr-me-scene {
+  color: var(--text);
+}
+
+.msr-me-rule {
+  margin-top: 24px;
+}
+
+.msr-me-grid {
+  flex: 0 0 650px;
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 96px;
+  align-items: start;
+  min-height: 0;
+  padding-top: 34px;
+}
+
+.msr-me-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-height: 0;
+}
+
+.msr-me-title {
+  margin: 0;
+  max-width: 980px;
+  font-size: 100px;
+  line-height: 1.04;
+}
+
+.msr-me-title span {
+  color: var(--accent);
+}
+
+.msr-me-sub {
+  width: 840px;
+  margin: 0;
+  color: var(--text-2);
+  font-family: var(--font-body);
+  font-size: 30px;
+  line-height: 1.5;
+}
+
+.msr-me-conditions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  width: 820px;
+}
+
+.msr-me-condition {
+  min-height: 84px;
+  display: grid;
+  align-content: center;
+  gap: 8px;
+  padding: 16px 20px;
+  border-top: var(--rule-w) var(--rule-style) var(--rule);
+  background: var(--surface-2);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 29px;
+  font-weight: 800;
+}
+
+.msr-me-condition b {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.12em;
+}
+
+.msr-me-board {
+  min-height: 610px;
+  padding: 28px 34px 26px;
+  background: var(--surface-2);
+}
+
+.msr-me-board-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: var(--rule-w) var(--rule-style) var(--rule);
+}
+
+.msr-me-board-head span {
+  color: var(--text-mute);
+  font-family: var(--font-mono);
+  font-size: 15px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.msr-me-board-head strong {
+  color: var(--text);
+  font-size: 28px;
+}
+
+.msr-me-chart {
+  width: 100%;
+  height: 426px;
+  margin-top: 20px;
+  overflow: visible;
+}
+
+.msr-me-axis {
+  stroke: var(--rule);
+  stroke-width: 2;
+}
+
+.msr-me-price-path,
+.msr-me-bounce-path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.msr-me-price-path {
+  stroke: var(--text);
+  stroke-width: 7;
+  stroke-dasharray: 430;
+  stroke-dashoffset: 260;
+  transition: stroke-dashoffset 800ms var(--ease-quart);
+}
+
+.msr-me-chart.msr-me-is-dropping .msr-me-price-path {
+  stroke-dashoffset: 0;
+}
+
+.msr-me-bounce-path {
+  stroke: var(--accent);
+  stroke-width: 7;
+  stroke-dasharray: 132;
+  stroke-dashoffset: 132;
+  animation: msr-me-draw-bounce 900ms var(--ease-quart) forwards;
+}
+
+.msr-me-cost-line {
+  stroke: var(--accent);
+  stroke-width: 4;
+  stroke-dasharray: 12 12;
+  transition:
+    x1 780ms var(--ease-quart),
+    x2 780ms var(--ease-quart),
+    y1 780ms var(--ease-quart),
+    y2 780ms var(--ease-quart);
+}
+
+.msr-me-cost-label,
+.msr-me-fill text,
+.msr-me-exit text {
+  fill: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.msr-me-fill {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 620ms var(--ease-quart),
+    transform 620ms var(--ease-quart);
+}
+
+.msr-me-fill.msr-me-is-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.msr-me-fill circle {
+  fill: var(--surface);
+  stroke: var(--accent);
+  stroke-width: 5;
+}
+
+.msr-me-exit path {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.msr-me-exit {
+  animation: msr-me-pop 620ms var(--ease-quart) both;
+}
+
+.msr-me-price-tags {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  color: var(--text-mute);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  text-align: center;
+}
+
+.msr-me-ledger {
+  position: absolute;
+  left: 140px;
+  right: 140px;
+  bottom: 220px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.msr-me-layer {
+  min-height: 148px;
+  display: grid;
+  grid-template-columns: 1fr 40px 1fr;
+  align-items: end;
+  gap: 22px;
+  padding: 22px 24px;
+  opacity: 0.3;
+  transform: translateY(18px);
+  transition:
+    opacity 640ms var(--ease-quart),
+    transform 640ms var(--ease-quart),
+    background 640ms var(--ease-quart);
+}
+
+.msr-me-layer.msr-me-is-active {
+  opacity: 1;
+  transform: translateY(0);
+  background: var(--surface-2);
+}
+
+.msr-me-layer strong {
+  display: block;
+  margin-top: 10px;
+  font-size: 32px;
+  line-height: 1;
+}
+
+.msr-me-layer dl {
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.msr-me-layer dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.msr-me-layer dt,
+.msr-me-layer dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 15px;
+}
+
+.msr-me-layer dt {
+  color: var(--text-mute);
+}
+
+.msr-me-layer dd {
+  color: var(--text);
+  font-weight: 800;
+}
+
+.msr-me-bar {
+  width: 40px;
+  height: var(--msr-me-bar);
+  border-top: var(--bw-4) solid var(--accent);
+  background: var(--accent-soft);
+  transform-origin: bottom center;
+  transform: scaleY(0.18);
+  transition: transform 720ms var(--ease-quart);
+}
+
+.msr-me-layer.msr-me-is-active .msr-me-bar {
+  transform: scaleY(1);
+}
+
+.msr-me-close {
+  position: absolute;
+  left: 140px;
+  right: 140px;
+  bottom: var(--subtitle-safe-bottom);
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 34px;
+  border-top: var(--bw-4) solid var(--accent);
+  background: var(--surface-3);
+  color: var(--text);
+  font-size: 34px;
+  font-weight: 800;
+  text-align: center;
+  opacity: 0;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(26px)
+    scale(var(--collision-scale));
+  transform-origin: var(--collision-origin, bottom center);
+  transition: opacity 700ms var(--ease-quart);
+}
+
+.msr-me-close.msr-me-is-visible {
+  opacity: 1;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(0)
+    scale(var(--collision-scale));
+}
+
+@keyframes msr-me-draw-bounce {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes msr-me-pop {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,165 @@
+.player-shell {
+  position: fixed;
+  inset: 0;
+  z-index: 11;
+  pointer-events: none;
+}
+
+.player-bottom-bar {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  z-index: 13;
+  width: min(1180px, calc(100vw - 40px));
+  opacity: 0;
+  transform: translate(-50%, calc(100% + 24px));
+  display: grid;
+  grid-template-columns: auto auto auto auto 1fr auto minmax(160px, auto);
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: #000000;
+  color: var(--surface);
+  border: var(--rule-w) var(--rule-style) var(--text);
+  border-top: 0;
+  border-radius: 0 0 23px 23px;
+  box-shadow: var(--shadow-stage);
+  font-family: var(--font-mono);
+  pointer-events: none;
+  transition: opacity var(--dur-base) var(--ease-quart),
+    transform var(--dur-base) var(--ease-quart);
+}
+
+.player-shell.is-step-mode .player-bottom-bar {
+  grid-template-columns: auto auto auto 1fr auto minmax(170px, auto);
+}
+
+.player-shell:has(+ .pb-hover:hover) .player-bottom-bar,
+.player-shell:has(+ .pb-hover:focus-within) .player-bottom-bar,
+.player-shell:has(.player-bottom-bar:hover) .player-bottom-bar,
+.player-shell:has(.player-bottom-bar:focus-within) .player-bottom-bar {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-50%);
+}
+
+.player-shell:has(+ .pb-hover:hover) .subtitle-layer,
+.player-shell:has(+ .pb-hover:focus-within) .subtitle-layer,
+.player-shell:has(.player-bottom-bar:hover) .subtitle-layer,
+.player-shell:has(.player-bottom-bar:focus-within) .subtitle-layer {
+  bottom: 152px;
+}
+
+html[data-caption-safe-stage="true"] .player-bottom-bar {
+  left: var(--stage-center-x);
+  bottom: var(--caption-bar-bottom);
+  width: min(1180px, calc(var(--stage-frame-width) - 24px));
+  grid-template-columns: auto auto auto auto 1fr auto minmax(120px, auto);
+  gap: 8px;
+  padding: 5px 10px;
+  border-top: var(--rule-w) var(--rule-style) var(--text);
+  border-radius: 0;
+  transform: translate(-50%, calc(100% + 10px));
+}
+
+html[data-caption-safe-stage="true"] .player-shell:has(+ .pb-hover:hover) .player-bottom-bar,
+html[data-caption-safe-stage="true"] .player-shell:has(+ .pb-hover:focus-within) .player-bottom-bar,
+html[data-caption-safe-stage="true"] .player-shell:has(.player-bottom-bar:hover) .player-bottom-bar,
+html[data-caption-safe-stage="true"] .player-shell:has(.player-bottom-bar:focus-within) .player-bottom-bar {
+  transform: translateX(-50%);
+}
+
+html[data-caption-safe-stage="true"] .player-shell:has(+ .pb-hover:hover) .subtitle-layer,
+html[data-caption-safe-stage="true"] .player-shell:has(+ .pb-hover:focus-within) .subtitle-layer,
+html[data-caption-safe-stage="true"] .player-shell:has(.player-bottom-bar:hover) .subtitle-layer,
+html[data-caption-safe-stage="true"] .player-shell:has(.player-bottom-bar:focus-within) .subtitle-layer {
+  top: var(--caption-layer-top);
+  bottom: auto;
+}
+
+html[data-caption-safe-stage="true"] .player-bottom-bar button,
+html[data-caption-safe-stage="true"] .player-caption-toggle {
+  min-height: 26px;
+  padding: 0 8px;
+  font-size: 11px;
+}
+
+html[data-caption-safe-stage="true"] .player-time,
+html[data-caption-safe-stage="true"] .player-status {
+  font-size: 10px;
+}
+
+.player-bottom-bar button,
+.player-caption-toggle {
+  min-height: 34px;
+  padding: 0 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: var(--rule-w) var(--rule-style) rgba(22, 24, 18, 0.4);
+  color: var(--surface);
+  cursor: pointer;
+  font-size: 12px;
+  letter-spacing: 0;
+}
+
+.player-bottom-bar button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.player-record {
+  background: var(--accent);
+}
+
+.player-caption-toggle input {
+  margin: 0;
+}
+
+.player-seek {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+.player-time,
+.player-status {
+  white-space: nowrap;
+  font-size: 11px;
+  color: rgba(22, 24, 18, 0.74);
+}
+
+.player-error {
+  position: fixed;
+  right: 24px;
+  bottom: 84px;
+  z-index: 14;
+  max-width: 520px;
+  padding: 14px 16px;
+  background: var(--accent);
+  color: var(--surface);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.35;
+  pointer-events: auto;
+}
+
+.player-shell.is-recording,
+.player-shell.is-recording * {
+  cursor: none !important;
+}
+
+.player-shell.is-recording .player-bottom-bar,
+html[data-canvas-recording="true"] .player-bottom-bar,
+.player-shell.is-recording .player-error,
+html[data-canvas-recording="true"] .player-error {
+  display: none;
+}
+
+.player-shell.is-recording + .pb-hover {
+  display: none;
+}
+
+html[data-canvas-recording="true"] .pb-hover {
+  display: none;
+}

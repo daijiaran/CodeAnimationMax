@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "policyId": "ci",
+  "mode": "ci",
+  "allowNetwork": false,
+  "allowRealMiniMax": false,
+  "allowRender": false,
+  "allowedReadPaths": [
+    "agent-harness/**",
+    "tools/**",
+    "video-core/**"
+  ],
+  "allowedWritePaths": [
+    "agent-harness/runs/**"
+  ],
+  "allowedCommands": [
+    "node"
+  ],
+  "redactEnvPatterns": [
+    "MINIMAX",
+    "API_KEY",
+    "TOKEN",
+    "SECRET"
+  ]
+}

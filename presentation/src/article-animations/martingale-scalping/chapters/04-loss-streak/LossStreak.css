@@ -1,0 +1,225 @@
+.ls-scene {
+  color: var(--text);
+}
+
+.ls-head {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 44px;
+  align-items: baseline;
+  padding-bottom: 28px;
+  border-bottom: var(--rule-w) var(--rule-style) var(--rule);
+}
+
+.ls-title {
+  margin: 0;
+  font-size: 72px;
+  line-height: 1.08;
+}
+
+.ls-layout {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 0.62fr 1.38fr;
+  gap: 34px;
+  align-items: center;
+}
+
+.ls-model {
+  min-height: 570px;
+  padding: 38px;
+  display: grid;
+  align-content: space-between;
+}
+
+.ls-model strong {
+  color: var(--accent);
+  font-size: 156px;
+}
+
+.ls-model p {
+  margin: 0;
+  color: var(--text-2);
+  font-family: var(--font-body);
+  font-size: 30px;
+}
+
+.ls-win {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-top: 26px;
+  border-top: var(--rule-w) var(--rule-style) var(--rule);
+  font-family: var(--font-mono);
+}
+
+.ls-win span {
+  color: var(--text-mute);
+  font-size: 16px;
+}
+
+.ls-win b {
+  color: var(--accent);
+  font-size: 48px;
+}
+
+.ls-bars {
+  padding: 34px;
+}
+
+.ls-bars-head,
+.ls-row {
+  display: grid;
+  grid-template-columns: 150px 1fr 132px;
+  gap: 22px;
+  align-items: center;
+}
+
+.ls-bars-head {
+  min-height: 48px;
+  color: var(--text-mute);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0;
+}
+
+.ls-row {
+  min-height: 82px;
+  border-top: var(--rule-w) var(--rule-style) var(--rule);
+  visibility: hidden;
+  opacity: 0;
+  transform: translateX(28px);
+  transition:
+    opacity 650ms var(--ease-quart),
+    transform 650ms var(--ease-quart);
+}
+
+.ls-row.is-visible {
+  visibility: visible;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.ls-row strong {
+  color: var(--text);
+  font-size: 30px;
+}
+
+.ls-row span {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.ls-track {
+  height: 24px;
+  background: var(--surface-3);
+  border: var(--rule-w) var(--rule-style) var(--rule);
+}
+
+.ls-fill {
+  display: block;
+  width: var(--bar-width);
+  height: 100%;
+  background: var(--accent);
+  transform-origin: left center;
+  animation: ls-grow 900ms var(--ease-quart) both;
+}
+
+.ls-trend {
+  position: absolute;
+  left: 100px;
+  right: 100px;
+  bottom: 300px;
+  display: grid;
+  grid-template-columns: 1fr 170px 1fr;
+  gap: 28px;
+  align-items: center;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 650ms var(--ease-quart),
+    transform 650ms var(--ease-quart);
+}
+
+.ls-trend.is-visible {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ls-trend span,
+.ls-trend strong {
+  min-height: 76px;
+  display: grid;
+  place-items: center;
+  border-top: var(--rule-w) var(--rule-style) var(--rule);
+  background: var(--surface-2);
+  font-size: 32px;
+}
+
+.ls-trend span {
+  color: var(--text-mute);
+}
+
+.ls-trend strong {
+  color: var(--accent);
+}
+
+.ls-trend i {
+  height: 4px;
+  background: var(--accent);
+  position: relative;
+}
+
+.ls-trend i::after {
+  content: "";
+  position: absolute;
+  right: -2px;
+  top: 50%;
+  width: 26px;
+  height: 26px;
+  border-top: 4px solid var(--accent);
+  border-right: 4px solid var(--accent);
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.ls-close {
+  position: absolute;
+  left: 100px;
+  right: 100px;
+  bottom: var(--subtitle-safe-bottom);
+  padding-top: 24px;
+  border-top: var(--rule-w) var(--rule-style) var(--rule);
+  color: var(--accent);
+  font-size: 50px;
+  font-weight: 800;
+  visibility: hidden;
+  opacity: 0;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(24px)
+    scale(var(--collision-scale));
+  transform-origin: var(--collision-origin, bottom center);
+  transition: opacity 700ms var(--ease-quart);
+}
+
+.ls-close.is-visible {
+  visibility: visible;
+  opacity: 1;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(0)
+    scale(var(--collision-scale));
+}
+
+@keyframes ls-grow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}

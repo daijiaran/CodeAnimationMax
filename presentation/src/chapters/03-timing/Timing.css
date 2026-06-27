@@ -1,0 +1,203 @@
+.ti-scene {
+  color: var(--text);
+}
+
+.ti-head {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  padding-bottom: 26px;
+  border-bottom: var(--rule-w) var(--rule-style) var(--rule);
+}
+
+.ti-title {
+  margin: 0;
+  max-width: 1180px;
+  font-size: 76px;
+  line-height: 1.08;
+}
+
+.ti-paths {
+  margin-top: 46px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 34px;
+}
+
+.ti-panel {
+  min-height: 520px;
+  padding: 34px;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 700ms var(--ease-quart),
+    transform 700ms var(--ease-quart);
+}
+
+.ti-panel.is-active {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ti-panel-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.ti-panel h3 {
+  margin: 0;
+  font-size: 42px;
+  line-height: 1.1;
+}
+
+.ti-panel svg {
+  margin-top: 22px;
+  width: 100%;
+  height: 330px;
+}
+
+.ti-axis {
+  fill: none;
+  stroke: var(--rule);
+  stroke-width: 2;
+}
+
+.ti-path {
+  fill: none;
+  stroke-width: 7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 900;
+  stroke-dashoffset: 900;
+}
+
+.ti-panel.is-active .ti-path {
+  animation: ti-draw 1100ms var(--ease-quart) forwards;
+}
+
+.ti-range {
+  stroke: var(--accent);
+}
+
+.ti-trend {
+  stroke: var(--text);
+}
+
+.ti-price-label {
+  fill: var(--text-mute);
+  font-family: var(--font-mono);
+  font-size: 22px;
+  letter-spacing: 0;
+}
+
+.ti-panel p {
+  margin: 8px 0 0;
+  font-family: var(--font-body);
+  font-size: 27px;
+  line-height: 1.42;
+  color: var(--text-2);
+}
+
+.ti-outcomes {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 600ms var(--ease-quart),
+    transform 600ms var(--ease-quart);
+}
+
+.ti-outcomes.is-visible {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ti-outcomes div {
+  padding: 20px 22px;
+  border-top: 4px solid var(--accent);
+  background: var(--surface-2);
+}
+
+.ti-outcomes strong,
+.ti-outcomes span {
+  display: block;
+}
+
+.ti-outcomes strong {
+  font-size: 27px;
+}
+
+.ti-outcomes span {
+  margin-top: 8px;
+  font-family: var(--font-body);
+  color: var(--text-2);
+  font-size: 22px;
+}
+
+.ti-checklist {
+  position: absolute;
+  left: 100px;
+  right: 100px;
+  bottom: var(--subtitle-safe-bottom);
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  gap: 28px;
+  align-items: center;
+  padding: 22px 28px;
+  visibility: hidden;
+  opacity: 0;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(30px)
+    scale(var(--collision-scale));
+  transform-origin: var(--collision-origin, bottom center);
+  transition: opacity 700ms var(--ease-quart);
+}
+
+.ti-checklist.is-visible {
+  visibility: visible;
+  opacity: 1;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(0)
+    scale(var(--collision-scale));
+}
+
+.ti-check-items {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  transition:
+    grid-template-columns 420ms var(--ease-quart),
+    gap 420ms var(--ease-quart);
+}
+
+.ti-checklist[data-collision-state~="scaled"] .ti-check-items,
+.ti-checklist[data-collision-state~="shifted"] .ti-check-items {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ti-check-items span {
+  padding: 14px 18px;
+  text-align: center;
+  border: var(--rule-w) var(--rule-style) var(--rule);
+  background: var(--accent-soft);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+@keyframes ti-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}

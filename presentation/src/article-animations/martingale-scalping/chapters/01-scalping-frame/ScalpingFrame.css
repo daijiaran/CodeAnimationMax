@@ -1,0 +1,124 @@
+.sf-scene {
+  color: var(--text);
+}
+
+.sf-rule {
+  margin-top: 24px;
+}
+
+.sf-layout {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 76px;
+  align-items: center;
+}
+
+.sf-lead {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.sf-title {
+  margin: 0;
+  max-width: 980px;
+  font-size: 112px;
+  line-height: 1.04;
+}
+
+.sf-accent {
+  color: var(--accent);
+}
+
+.sf-sub {
+  width: 760px;
+  margin: 0;
+  color: var(--text-2);
+  font-family: var(--font-body);
+  font-size: 32px;
+  line-height: 1.55;
+}
+
+.sf-terms {
+  display: grid;
+  gap: 24px;
+}
+
+.sf-term {
+  min-height: 250px;
+  padding: 34px;
+  display: grid;
+  align-content: start;
+  gap: 18px;
+  opacity: 0.42;
+  transform: translateX(34px);
+  transition:
+    opacity 700ms var(--ease-quart),
+    transform 700ms var(--ease-quart),
+    background 700ms var(--ease-quart);
+}
+
+.sf-term.is-active {
+  opacity: 1;
+  transform: translateX(0);
+  background: var(--surface-2);
+}
+
+.sf-term strong {
+  font-size: 48px;
+  line-height: 1.12;
+}
+
+.sf-term p {
+  margin: 0;
+  color: var(--text-2);
+  font-family: var(--font-body);
+  font-size: 25px;
+  line-height: 1.45;
+}
+
+.sf-formula {
+  position: absolute;
+  left: 100px;
+  right: 100px;
+  bottom: var(--subtitle-safe-bottom);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  visibility: hidden;
+  opacity: 0;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(26px)
+    scale(var(--collision-scale));
+  transform-origin: var(--collision-origin, bottom center);
+  transition: opacity 700ms var(--ease-quart);
+}
+
+.sf-formula.is-visible {
+  visibility: visible;
+  opacity: 1;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(0)
+    scale(var(--collision-scale));
+}
+
+.sf-chip {
+  min-height: 86px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 24px;
+  border-top: var(--rule-w) var(--rule-style) var(--rule);
+  background: var(--accent-soft);
+  color: var(--text);
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.sf-chip-index {
+  color: var(--accent);
+  font-size: 14px;
+}

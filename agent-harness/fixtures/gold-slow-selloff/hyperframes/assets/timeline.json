@@ -1,0 +1,899 @@
+{
+  "projectId": "gold-slow-selloff",
+  "generatedAt": "2026-06-24T12:52:47.174Z",
+  "mode": "minimax-api-per-cue",
+  "voice": "audiobook_male_1",
+  "tts": {
+    "provider": "MiniMax",
+    "model": "speech-2.8-hd",
+    "voiceId": "audiobook_male_1",
+    "speed": 1.3,
+    "mode": "per-cue",
+    "endpoints": {
+      "create": "https://api.minimaxi.com/v1/t2a_async_v2",
+      "query": "https://api.minimaxi.com/v1/query/t2a_async_query_v2",
+      "retrieve": "https://api.minimaxi.com/v1/files/retrieve"
+    }
+  },
+  "audio": {
+    "src": "/generated/gold-slow-selloff/narration.mp3",
+    "wav": "/generated/gold-slow-selloff/narration.wav",
+    "sampleRate": 32000,
+    "bitrate": "128k"
+  },
+  "vtt": "/generated/gold-slow-selloff/storyboard.vtt",
+  "totalDuration": 100.391,
+  "entries": [
+    {
+      "globalIndex": 0,
+      "chapter": 0,
+      "step": 0,
+      "title": "阴跌比暴跌更磨人",
+      "text": "最近黄金这走势，两个字，磨人。",
+      "animationTrigger": {
+        "kind": "reveal",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 0,
+      "cueEnd": 3.125,
+      "end": 3.305,
+      "duration": 3.125
+    },
+    {
+      "globalIndex": 1,
+      "chapter": 0,
+      "step": 0,
+      "title": "阴跌比暴跌更磨人",
+      "text": "很多人不是被一根线打懵的。",
+      "animationTrigger": {
+        "kind": "split",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "不是"
+        ],
+        "intensity": 0.68
+      },
+      "start": 3.305,
+      "cueEnd": 5.328,
+      "end": 5.508,
+      "duration": 2.024
+    },
+    {
+      "globalIndex": 2,
+      "chapter": 0,
+      "step": 1,
+      "title": "阴跌比暴跌更磨人",
+      "text": "它不是一根大阴线砸下来。",
+      "animationTrigger": {
+        "kind": "split",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "不是"
+        ],
+        "intensity": 0.68
+      },
+      "start": 5.508,
+      "cueEnd": 7.051,
+      "end": 7.231,
+      "duration": 1.543
+    },
+    {
+      "globalIndex": 3,
+      "chapter": 0,
+      "step": 2,
+      "title": "阴跌比暴跌更磨人",
+      "text": "而是每天阴跌一点，再磨一点。",
+      "animationTrigger": {
+        "kind": "split",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "而是"
+        ],
+        "intensity": 0.68
+      },
+      "start": 7.231,
+      "cueEnd": 9.202,
+      "end": 9.382,
+      "duration": 1.971
+    },
+    {
+      "globalIndex": 4,
+      "chapter": 0,
+      "step": 3,
+      "title": "阴跌比暴跌更磨人",
+      "text": "你以为自己是在等回本。",
+      "animationTrigger": {
+        "kind": "slide-in",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 9.382,
+      "cueEnd": 10.734,
+      "end": 10.914,
+      "duration": 1.352
+    },
+    {
+      "globalIndex": 5,
+      "chapter": 0,
+      "step": 3,
+      "title": "阴跌比暴跌更磨人",
+      "text": "结果等来的，是保证金告急。",
+      "animationTrigger": {
+        "kind": "pulse",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 10.914,
+      "cueEnd": 12.8,
+      "end": 12.98,
+      "duration": 1.886
+    },
+    {
+      "globalIndex": 6,
+      "chapter": 1,
+      "step": 0,
+      "title": "盘面数据先摆出来",
+      "text": "先看盘面，别只看情绪。",
+      "animationTrigger": {
+        "kind": "slide-in",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 12.98,
+      "cueEnd": 14.928,
+      "end": 15.108,
+      "duration": 1.948
+    },
+    {
+      "globalIndex": 7,
+      "chapter": 1,
+      "step": 0,
+      "title": "盘面数据先摆出来",
+      "text": "6月22日，前月黄金收4181.90美元。",
+      "animationTrigger": {
+        "kind": "number-roll",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "6",
+          "22",
+          "4181.90美元"
+        ],
+        "intensity": 0.82
+      },
+      "start": 15.108,
+      "cueEnd": 18.428,
+      "end": 18.608,
+      "duration": 3.32
+    },
+    {
+      "globalIndex": 8,
+      "chapter": 1,
+      "step": 1,
+      "title": "盘面数据先摆出来",
+      "text": "这一天跌了1%。",
+      "animationTrigger": {
+        "kind": "number-roll",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "1%"
+        ],
+        "intensity": 0.82
+      },
+      "start": 18.608,
+      "cueEnd": 19.696,
+      "end": 19.876,
+      "duration": 1.088
+    },
+    {
+      "globalIndex": 9,
+      "chapter": 1,
+      "step": 1,
+      "title": "盘面数据先摆出来",
+      "text": "而且已经连续第二个交易日下跌。",
+      "animationTrigger": {
+        "kind": "reveal",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "第二"
+        ],
+        "intensity": 0.66
+      },
+      "start": 19.876,
+      "cueEnd": 21.654,
+      "end": 21.834,
+      "duration": 1.778
+    },
+    {
+      "globalIndex": 10,
+      "chapter": 1,
+      "step": 2,
+      "title": "盘面数据先摆出来",
+      "text": "6月23日早盘，前月报4129.10美元。",
+      "animationTrigger": {
+        "kind": "number-roll",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "6",
+          "23",
+          "4129.10美元"
+        ],
+        "intensity": 0.82
+      },
+      "start": 21.834,
+      "cueEnd": 25.639,
+      "end": 25.819,
+      "duration": 3.805
+    },
+    {
+      "globalIndex": 11,
+      "chapter": 1,
+      "step": 3,
+      "title": "盘面数据先摆出来",
+      "text": "也就是，4200关口被打穿了。",
+      "animationTrigger": {
+        "kind": "number-roll",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "4200"
+        ],
+        "intensity": 0.82
+      },
+      "start": 25.819,
+      "cueEnd": 28.37,
+      "end": 28.55,
+      "duration": 2.552
+    },
+    {
+      "globalIndex": 12,
+      "chapter": 1,
+      "step": 4,
+      "title": "盘面数据先摆出来",
+      "text": "更关键的是，从5405高点算。",
+      "animationTrigger": {
+        "kind": "number-roll",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "5405"
+        ],
+        "intensity": 0.82
+      },
+      "start": 28.55,
+      "cueEnd": 31.02,
+      "end": 31.2,
+      "duration": 2.47
+    },
+    {
+      "globalIndex": 13,
+      "chapter": 1,
+      "step": 4,
+      "title": "盘面数据先摆出来",
+      "text": "黄金已经回撤约23%。",
+      "animationTrigger": {
+        "kind": "number-roll",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "23%"
+        ],
+        "intensity": 0.82
+      },
+      "start": 31.2,
+      "cueEnd": 33.038,
+      "end": 33.218,
+      "duration": 1.838
+    },
+    {
+      "globalIndex": 14,
+      "chapter": 2,
+      "step": 0,
+      "title": "一手100盎司的杠杆账",
+      "text": "这就不是小波动了。",
+      "animationTrigger": {
+        "kind": "split",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "不是"
+        ],
+        "intensity": 0.68
+      },
+      "start": 33.218,
+      "cueEnd": 34.121,
+      "end": 34.301,
+      "duration": 0.903
+    },
+    {
+      "globalIndex": 15,
+      "chapter": 2,
+      "step": 0,
+      "title": "一手100盎司的杠杆账",
+      "text": "这是高位资产的系统性回吐。",
+      "animationTrigger": {
+        "kind": "pulse",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 34.301,
+      "cueEnd": 36.311,
+      "end": 36.491,
+      "duration": 2.01
+    },
+    {
+      "globalIndex": 16,
+      "chapter": 2,
+      "step": 1,
+      "title": "一手100盎司的杠杆账",
+      "text": "CME写得很清楚。",
+      "animationTrigger": {
+        "kind": "slide-in",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 36.491,
+      "cueEnd": 37.741,
+      "end": 37.921,
+      "duration": 1.25
+    },
+    {
+      "globalIndex": 17,
+      "chapter": 2,
+      "step": 1,
+      "title": "一手100盎司的杠杆账",
+      "text": "标准黄金期货，一手是100盎司。",
+      "animationTrigger": {
+        "kind": "number-roll",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "100"
+        ],
+        "intensity": 0.82
+      },
+      "start": 37.921,
+      "cueEnd": 40.319,
+      "end": 40.499,
+      "duration": 2.398
+    },
+    {
+      "globalIndex": 18,
+      "chapter": 2,
+      "step": 2,
+      "title": "一手100盎司的杠杆账",
+      "text": "金价每跌10美元。",
+      "animationTrigger": {
+        "kind": "number-roll",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "10美元"
+        ],
+        "intensity": 0.82
+      },
+      "start": 40.499,
+      "cueEnd": 41.971,
+      "end": 42.151,
+      "duration": 1.472
+    },
+    {
+      "globalIndex": 19,
+      "chapter": 2,
+      "step": 2,
+      "title": "一手100盎司的杠杆账",
+      "text": "一手就是1000美元浮亏。",
+      "animationTrigger": {
+        "kind": "number-roll",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "1000美元"
+        ],
+        "intensity": 0.82
+      },
+      "start": 42.151,
+      "cueEnd": 43.836,
+      "end": 44.016,
+      "duration": 1.686
+    },
+    {
+      "globalIndex": 20,
+      "chapter": 2,
+      "step": 3,
+      "title": "一手100盎司的杠杆账",
+      "text": "如果跌100美元。",
+      "animationTrigger": {
+        "kind": "number-roll",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "100美元"
+        ],
+        "intensity": 0.82
+      },
+      "start": 44.016,
+      "cueEnd": 45.163,
+      "end": 45.343,
+      "duration": 1.147
+    },
+    {
+      "globalIndex": 21,
+      "chapter": 2,
+      "step": 3,
+      "title": "一手100盎司的杠杆账",
+      "text": "一手就是1万美元浮亏。",
+      "animationTrigger": {
+        "kind": "number-roll",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "1"
+        ],
+        "intensity": 0.82
+      },
+      "start": 45.343,
+      "cueEnd": 47.473,
+      "end": 47.653,
+      "duration": 2.13
+    },
+    {
+      "globalIndex": 22,
+      "chapter": 2,
+      "step": 4,
+      "title": "一手100盎司的杠杆账",
+      "text": "三手五手往上一叠。",
+      "animationTrigger": {
+        "kind": "slide-in",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 47.653,
+      "cueEnd": 49.231,
+      "end": 49.411,
+      "duration": 1.578
+    },
+    {
+      "globalIndex": 23,
+      "chapter": 2,
+      "step": 4,
+      "title": "一手100盎司的杠杆账",
+      "text": "阴跌比暴跌，更容易把人磨爆。",
+      "animationTrigger": {
+        "kind": "pulse",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 49.411,
+      "cueEnd": 51.737,
+      "end": 51.917,
+      "duration": 2.326
+    },
+    {
+      "globalIndex": 24,
+      "chapter": 3,
+      "step": 0,
+      "title": "宏观背景在压估值",
+      "text": "再看宏观，WGC报告也给了背景。",
+      "animationTrigger": {
+        "kind": "slide-in",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 51.917,
+      "cueEnd": 54.629,
+      "end": 54.809,
+      "duration": 2.712
+    },
+    {
+      "globalIndex": 25,
+      "chapter": 3,
+      "step": 1,
+      "title": "宏观背景在压估值",
+      "text": "一季度LBMA均价到4872.9美元。",
+      "animationTrigger": {
+        "kind": "number-roll",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "4872.9美元"
+        ],
+        "intensity": 0.82
+      },
+      "start": 54.809,
+      "cueEnd": 58.773,
+      "end": 58.953,
+      "duration": 3.964
+    },
+    {
+      "globalIndex": 26,
+      "chapter": 3,
+      "step": 1,
+      "title": "宏观背景在压估值",
+      "text": "1月高点还摸到5405美元。",
+      "animationTrigger": {
+        "kind": "number-roll",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "1",
+          "5405美元"
+        ],
+        "intensity": 0.82
+      },
+      "start": 58.953,
+      "cueEnd": 62.01,
+      "end": 62.19,
+      "duration": 3.057
+    },
+    {
+      "globalIndex": 27,
+      "chapter": 3,
+      "step": 1,
+      "title": "宏观背景在压估值",
+      "text": "但高位之后，回调已经很明显。",
+      "animationTrigger": {
+        "kind": "split",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "但"
+        ],
+        "intensity": 0.68
+      },
+      "start": 62.19,
+      "cueEnd": 64.166,
+      "end": 64.346,
+      "duration": 1.976
+    },
+    {
+      "globalIndex": 28,
+      "chapter": 3,
+      "step": 2,
+      "title": "宏观背景在压估值",
+      "text": "经济放缓，利率继续下行。",
+      "animationTrigger": {
+        "kind": "slide-in",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 64.346,
+      "cueEnd": 66.934,
+      "end": 67.114,
+      "duration": 2.588
+    },
+    {
+      "globalIndex": 29,
+      "chapter": 3,
+      "step": 2,
+      "title": "宏观背景在压估值",
+      "text": "这种环境，对黄金还有支撑。",
+      "animationTrigger": {
+        "kind": "pulse",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 67.114,
+      "cueEnd": 69.044,
+      "end": 69.224,
+      "duration": 1.93
+    },
+    {
+      "globalIndex": 30,
+      "chapter": 3,
+      "step": 3,
+      "title": "宏观背景在压估值",
+      "text": "但如果增长更强。",
+      "animationTrigger": {
+        "kind": "split",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "但"
+        ],
+        "intensity": 0.68
+      },
+      "start": 69.224,
+      "cueEnd": 70.588,
+      "end": 70.768,
+      "duration": 1.364
+    },
+    {
+      "globalIndex": 31,
+      "chapter": 3,
+      "step": 3,
+      "title": "宏观背景在压估值",
+      "text": "美元更强，利率更高。",
+      "animationTrigger": {
+        "kind": "pulse",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 70.768,
+      "cueEnd": 72.581,
+      "end": 72.761,
+      "duration": 1.813
+    },
+    {
+      "globalIndex": 32,
+      "chapter": 3,
+      "step": 3,
+      "title": "宏观背景在压估值",
+      "text": "黄金就会被压下去。",
+      "animationTrigger": {
+        "kind": "slide-in",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 72.761,
+      "cueEnd": 73.864,
+      "end": 74.044,
+      "duration": 1.103
+    },
+    {
+      "globalIndex": 33,
+      "chapter": 4,
+      "step": 0,
+      "title": "别把仓位做成单边赌局",
+      "text": "所以这波黄金，危险不只在价格。",
+      "animationTrigger": {
+        "kind": "glow",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "所以"
+        ],
+        "intensity": 0.72
+      },
+      "start": 74.044,
+      "cueEnd": 76.324,
+      "end": 76.504,
+      "duration": 2.28
+    },
+    {
+      "globalIndex": 34,
+      "chapter": 4,
+      "step": 1,
+      "title": "别把仓位做成单边赌局",
+      "text": "真正危险，是仓位成了单边赌局。",
+      "animationTrigger": {
+        "kind": "shake",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "单边"
+        ],
+        "intensity": 0.78
+      },
+      "start": 76.504,
+      "cueEnd": 78.942,
+      "end": 79.122,
+      "duration": 2.439
+    },
+    {
+      "globalIndex": 35,
+      "chapter": 4,
+      "step": 2,
+      "title": "别把仓位做成单边赌局",
+      "text": "黄金可以做配置，也可以避险。",
+      "animationTrigger": {
+        "kind": "split",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "可"
+        ],
+        "intensity": 0.68
+      },
+      "start": 79.122,
+      "cueEnd": 81.425,
+      "end": 81.605,
+      "duration": 2.303
+    },
+    {
+      "globalIndex": 36,
+      "chapter": 4,
+      "step": 2,
+      "title": "别把仓位做成单边赌局",
+      "text": "但别把它当成只涨神话。",
+      "animationTrigger": {
+        "kind": "split",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "但"
+        ],
+        "intensity": 0.68
+      },
+      "start": 81.605,
+      "cueEnd": 83.211,
+      "end": 83.391,
+      "duration": 1.606
+    },
+    {
+      "globalIndex": 37,
+      "chapter": 4,
+      "step": 3,
+      "title": "别把仓位做成单边赌局",
+      "text": "方向看对，仓位错了，照样亏。",
+      "animationTrigger": {
+        "kind": "pulse",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 83.391,
+      "cueEnd": 85.734,
+      "end": 85.914,
+      "duration": 2.343
+    },
+    {
+      "globalIndex": 38,
+      "chapter": 4,
+      "step": 4,
+      "title": "别把仓位做成单边赌局",
+      "text": "节奏踩错，阴跌比暴跌更伤。",
+      "animationTrigger": {
+        "kind": "slide-in",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 85.914,
+      "cueEnd": 88.525,
+      "end": 88.705,
+      "duration": 2.611
+    },
+    {
+      "globalIndex": 39,
+      "chapter": 5,
+      "step": 0,
+      "title": "收尾金句和风险提示",
+      "text": "最后一句，送给被黄金磨麻的人。",
+      "animationTrigger": {
+        "kind": "glow",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "最后"
+        ],
+        "intensity": 0.72
+      },
+      "start": 88.705,
+      "cueEnd": 90.929,
+      "end": 91.109,
+      "duration": 2.224
+    },
+    {
+      "globalIndex": 40,
+      "chapter": 5,
+      "step": 1,
+      "title": "收尾金句和风险提示",
+      "text": "真正让人爆仓的。",
+      "animationTrigger": {
+        "kind": "shake",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "爆仓"
+        ],
+        "intensity": 0.78
+      },
+      "start": 91.109,
+      "cueEnd": 92.391,
+      "end": 92.571,
+      "duration": 1.282
+    },
+    {
+      "globalIndex": 41,
+      "chapter": 5,
+      "step": 1,
+      "title": "收尾金句和风险提示",
+      "text": "往往不是那一根大阴线。",
+      "animationTrigger": {
+        "kind": "split",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "不是"
+        ],
+        "intensity": 0.68
+      },
+      "start": 92.571,
+      "cueEnd": 93.915,
+      "end": 94.095,
+      "duration": 1.344
+    },
+    {
+      "globalIndex": 42,
+      "chapter": 5,
+      "step": 2,
+      "title": "收尾金句和风险提示",
+      "text": "而是你以为它还会涨的。",
+      "animationTrigger": {
+        "kind": "split",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [
+          "而是"
+        ],
+        "intensity": 0.68
+      },
+      "start": 94.095,
+      "cueEnd": 95.633,
+      "end": 95.813,
+      "duration": 1.537
+    },
+    {
+      "globalIndex": 43,
+      "chapter": 5,
+      "step": 2,
+      "title": "收尾金句和风险提示",
+      "text": "那一整段阴跌。",
+      "animationTrigger": {
+        "kind": "pulse",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 95.813,
+      "cueEnd": 97.066,
+      "end": 97.246,
+      "duration": 1.253
+    },
+    {
+      "globalIndex": 44,
+      "chapter": 5,
+      "step": 2,
+      "title": "收尾金句和风险提示",
+      "text": "仅供内容创作，不构成投资建议。",
+      "animationTrigger": {
+        "kind": "glow",
+        "delaySeconds": 0,
+        "durationSeconds": 0,
+        "matchKeywords": [],
+        "intensity": 0.58
+      },
+      "start": 97.246,
+      "cueEnd": 99.591,
+      "end": 100.391,
+      "duration": 2.345
+    }
+  ]
+}

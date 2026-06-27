@@ -1,0 +1,15 @@
+{
+  "name": "web-presentation-core",
+  "version": "1.0.0",
+  "category": "Web Presentation",
+  "description": "Turn scripts, articles, lessons, product demos, and talks into click-driven fixed-stage presentations with hard desktop_video, mobile_video, and web_only layout profiles. Ships a Vite + React + TypeScript scaffold, a (chapter, step) cursor model, hard collaboration checkpoints, chapter craft guidance, and a theme-token architecture.",
+  "homepage": "",
+  "compat": [
+    "claude-code",
+    "claude-ai",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "opencode"
+  ]
+}

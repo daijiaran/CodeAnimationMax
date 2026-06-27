@@ -1,0 +1,49 @@
+{
+  "themeId": "paper-press",
+  "hyperframesStyleFamily": "Soft Signal",
+  "canvasPreference": {
+    "defaultLayoutProfile": "desktop_video",
+    "desktopVideo": {
+      "width": 2560,
+      "height": 1440,
+      "stageHeight": 1300,
+      "captionReserve": 140
+    },
+    "mobileVideo": {
+      "width": 1080,
+      "height": 1920,
+      "contentWindow": {
+        "x": 60,
+        "y": 272,
+        "width": 960,
+        "height": 1280,
+        "aspectRatio": "3:4"
+      }
+    }
+  },
+  "motionMood": {
+    "sceneEntranceOffsetSeconds": 0.24,
+    "entranceDurationSeconds": [
+      0.72,
+      1.1
+    ],
+    "transitionDurationSeconds": [
+      0.65,
+      0.95
+    ],
+    "preferredEases": [
+      "sine.inOut",
+      "power2.out",
+      "power3.out"
+    ],
+    "backgroundDepth": "paper-or-rule"
+  },
+  "primitives": [
+    "hf-stage",
+    "hf-scene-content",
+    "hf-title",
+    "hf-hero-number",
+    "hf-card",
+    "hf-subtitle"
+  ]
+}

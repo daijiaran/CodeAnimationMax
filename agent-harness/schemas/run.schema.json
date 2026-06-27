@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeanimationmax.local/agent-harness/run.schema.json",
+  "title": "Agent Harness Run",
+  "type": "object",
+  "required": ["schemaVersion", "runId", "taskId", "status", "createdAt", "paths"],
+  "additionalProperties": true,
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "runId": { "type": "string", "minLength": 3 },
+    "taskId": { "type": "string", "minLength": 3 },
+    "status": { "enum": ["running", "pass", "fail", "blocked", "error"] },
+    "createdAt": { "type": "string" },
+    "completedAt": { "type": "string" },
+    "paths": { "type": "object" }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeanimationmax.local/agent-harness/trace-event.schema.json",
+  "title": "Agent Harness Trace Event",
+  "type": "object",
+  "required": ["runId", "type", "timestamp"],
+  "additionalProperties": true,
+  "properties": {
+    "runId": { "type": "string" },
+    "type": { "type": "string" },
+    "timestamp": { "type": "string" },
+    "stage": { "type": "string" },
+    "status": { "type": "string" },
+    "details": { "type": "object" }
+  }
+}

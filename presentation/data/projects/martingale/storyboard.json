@@ -1,0 +1,335 @@
+{
+  "projectId": "martingale",
+  "generatedAt": "2026-06-20T17:18:41.547Z",
+  "mode": "minimax-api-per-cue",
+  "voice": "audiobook_male_1",
+  "tts": {
+    "provider": "MiniMax",
+    "model": "speech-2.8-hd",
+    "voiceId": "audiobook_male_1",
+    "mode": "per-cue",
+    "endpoints": {
+      "create": "https://api.minimaxi.com/v1/t2a_async_v2",
+      "query": "https://api.minimaxi.com/v1/query/t2a_async_query_v2",
+      "retrieve": "https://api.minimaxi.com/v1/files/retrieve"
+    }
+  },
+  "audio": {
+    "src": "/generated/martingale/narration.mp3",
+    "wav": "/generated/martingale/narration.wav",
+    "sampleRate": 32000,
+    "bitrate": "128k"
+  },
+  "vtt": "/generated/martingale/storyboard.vtt",
+  "totalDuration": 190.234,
+  "entries": [
+    {
+      "globalIndex": 0,
+      "chapter": 0,
+      "step": 0,
+      "title": "策略不是万能钥匙",
+      "text": "看到一个量化策略短期赚钱，就直接开跑？这个坑，新手太容易踩。",
+      "start": 0,
+      "cueEnd": 6.174,
+      "end": 6.434,
+      "duration": 6.174
+    },
+    {
+      "globalIndex": 1,
+      "chapter": 0,
+      "step": 1,
+      "title": "策略不是万能钥匙",
+      "text": "策略不是万能钥匙。趋势、网格、均值回归、马丁型，每一种都有自己的天气。",
+      "start": 6.434,
+      "cueEnd": 14.414,
+      "end": 14.674,
+      "duration": 7.979
+    },
+    {
+      "globalIndex": 2,
+      "chapter": 0,
+      "step": 2,
+      "title": "策略不是万能钥匙",
+      "text": "今天聚焦马丁型。它很常见，也最容易被误会成稳赚。",
+      "start": 14.674,
+      "cueEnd": 19.538,
+      "end": 19.798,
+      "duration": 4.864
+    },
+    {
+      "globalIndex": 3,
+      "chapter": 0,
+      "step": 3,
+      "title": "策略不是万能钥匙",
+      "text": "我们只问一件事：它适合什么行情，又怕什么行情？",
+      "start": 19.798,
+      "cueEnd": 24.204,
+      "end": 24.464,
+      "duration": 4.406
+    },
+    {
+      "globalIndex": 4,
+      "chapter": 1,
+      "step": 0,
+      "title": "马丁怎么运转",
+      "text": "马丁型策略的核心很直：亏了，就把下一次投入加大。",
+      "start": 24.464,
+      "cueEnd": 29.324,
+      "end": 29.584,
+      "duration": 4.861
+    },
+    {
+      "globalIndex": 5,
+      "chapter": 1,
+      "step": 1,
+      "title": "马丁怎么运转",
+      "text": "第一次买一份，亏了。下一次就买两份。",
+      "start": 29.584,
+      "cueEnd": 33.825,
+      "end": 34.085,
+      "duration": 4.241
+    },
+    {
+      "globalIndex": 6,
+      "chapter": 1,
+      "step": 2,
+      "title": "马丁怎么运转",
+      "text": "如果继续亏，仓位来到四份。你会看到它开始变重。",
+      "start": 34.085,
+      "cueEnd": 38.995,
+      "end": 39.255,
+      "duration": 4.91
+    },
+    {
+      "globalIndex": 7,
+      "chapter": 1,
+      "step": 3,
+      "title": "马丁怎么运转",
+      "text": "再亏一次，下一单就是八份。仓位不是慢慢加，而是在翻倍。",
+      "start": 39.255,
+      "cueEnd": 45.012,
+      "end": 45.272,
+      "duration": 5.757
+    },
+    {
+      "globalIndex": 8,
+      "chapter": 1,
+      "step": 4,
+      "title": "马丁怎么运转",
+      "text": "放到交易里，就是价格越跌，系统越买；等回到平均成本上方，再统一止盈。",
+      "start": 45.272,
+      "cueEnd": 51.786,
+      "end": 52.046,
+      "duration": 6.514
+    },
+    {
+      "globalIndex": 9,
+      "chapter": 2,
+      "step": 0,
+      "title": "入场时机为什么关键",
+      "text": "马丁最怕的不是小波动。它怕的是方向一直错。",
+      "start": 52.046,
+      "cueEnd": 56.592,
+      "end": 56.852,
+      "duration": 4.546
+    },
+    {
+      "globalIndex": 10,
+      "chapter": 2,
+      "step": 1,
+      "title": "入场时机为什么关键",
+      "text": "如果价格从一百跌到九十八，又回到一百零一，摊低成本就显得很舒服。",
+      "start": 56.852,
+      "cueEnd": 64.057,
+      "end": 64.317,
+      "duration": 7.205
+    },
+    {
+      "globalIndex": 11,
+      "chapter": 2,
+      "step": 2,
+      "title": "入场时机为什么关键",
+      "text": "但如果价格从一百一路跌到九十、八十、七十，中间没有像样反弹，仓位就会越来越重。",
+      "start": 64.317,
+      "cueEnd": 71.872,
+      "end": 72.132,
+      "duration": 7.556
+    },
+    {
+      "globalIndex": 12,
+      "chapter": 2,
+      "step": 3,
+      "title": "入场时机为什么关键",
+      "text": "同一个马丁策略，在震荡里看起来很稳，在单边下跌里可能快速爆仓。",
+      "start": 72.132,
+      "cueEnd": 78.575,
+      "end": 78.835,
+      "duration": 6.443
+    },
+    {
+      "globalIndex": 13,
+      "chapter": 2,
+      "step": 4,
+      "title": "入场时机为什么关键",
+      "text": "入场前，至少看四件事：极端趋势、重大消息、流动性异常、波动率放大。",
+      "start": 78.835,
+      "cueEnd": 86.165,
+      "end": 86.425,
+      "duration": 7.33
+    },
+    {
+      "globalIndex": 14,
+      "chapter": 3,
+      "step": 0,
+      "title": "指数级加仓和连亏概率",
+      "text": "真正的风险，藏在加仓速度里。前几层很轻，后面会突然变重。",
+      "start": 86.425,
+      "cueEnd": 93.114,
+      "end": 93.374,
+      "duration": 6.689
+    },
+    {
+      "globalIndex": 15,
+      "chapter": 3,
+      "step": 1,
+      "title": "指数级加仓和连亏概率",
+      "text": "连续亏三次，前面已经压了七个单位。下一单要八个单位，总资金要十五。",
+      "start": 93.374,
+      "cueEnd": 100.163,
+      "end": 100.423,
+      "duration": 6.789
+    },
+    {
+      "globalIndex": 16,
+      "chapter": 3,
+      "step": 2,
+      "title": "指数级加仓和连亏概率",
+      "text": "连续亏五次，已亏损仓位是三十一。下一单要三十二，总资金要六十三。",
+      "start": 100.423,
+      "cueEnd": 107.363,
+      "end": 107.623,
+      "duration": 6.94
+    },
+    {
+      "globalIndex": 17,
+      "chapter": 3,
+      "step": 3,
+      "title": "指数级加仓和连亏概率",
+      "text": "连续亏八次，总资金要五百一十一。连续亏十次，总资金要两千零四十七。",
+      "start": 107.623,
+      "cueEnd": 116.061,
+      "end": 116.321,
+      "duration": 8.438
+    },
+    {
+      "globalIndex": 18,
+      "chapter": 3,
+      "step": 4,
+      "title": "指数级加仓和连亏概率",
+      "text": "如果两百次交易都是五五开，至少出现一次五连亏的概率约百分之九十六点六。",
+      "start": 116.321,
+      "cueEnd": 122.707,
+      "end": 122.967,
+      "duration": 6.386
+    },
+    {
+      "globalIndex": 19,
+      "chapter": 3,
+      "step": 5,
+      "title": "指数级加仓和连亏概率",
+      "text": "所以马丁考验的不是平时能不能盈利，而是最坏情况来了以后还能不能活着。",
+      "start": 122.967,
+      "cueEnd": 130.691,
+      "end": 130.951,
+      "duration": 7.724
+    },
+    {
+      "globalIndex": 20,
+      "chapter": 4,
+      "step": 0,
+      "title": "适合与不适合",
+      "text": "马丁不是不能用，它挑环境。先看适合和不适合的地图。",
+      "start": 130.951,
+      "cueEnd": 136.65,
+      "end": 136.91,
+      "duration": 5.699
+    },
+    {
+      "globalIndex": 21,
+      "chapter": 4,
+      "step": 1,
+      "title": "适合与不适合",
+      "text": "比较适合的是震荡行情和流动性好的品种。价格有来有回，滑点也别太狠。",
+      "start": 136.91,
+      "cueEnd": 144.65,
+      "end": 144.91,
+      "duration": 7.74
+    },
+    {
+      "globalIndex": 22,
+      "chapter": 4,
+      "step": 2,
+      "title": "适合与不适合",
+      "text": "还要低杠杆，并且有明确风控边界。比如最多加仓四层或五层。",
+      "start": 144.91,
+      "cueEnd": 151.538,
+      "end": 151.798,
+      "duration": 6.628
+    },
+    {
+      "globalIndex": 23,
+      "chapter": 4,
+      "step": 3,
+      "title": "适合与不适合",
+      "text": "不适合的是单边趋势和高杠杆合约。越跌越买，很容易越陷越深。",
+      "start": 151.798,
+      "cueEnd": 159.171,
+      "end": 159.431,
+      "duration": 7.374
+    },
+    {
+      "globalIndex": 24,
+      "chapter": 4,
+      "step": 4,
+      "title": "适合与不适合",
+      "text": "重大消息前后也要小心。没有止损的死扛系统，风险最大。",
+      "start": 159.431,
+      "cueEnd": 164.276,
+      "end": 164.536,
+      "duration": 4.845
+    },
+    {
+      "globalIndex": 25,
+      "chapter": 5,
+      "step": 0,
+      "title": "新手安全边界与结论",
+      "text": "新手先把边界写清楚。别把马丁当稳赚，别急着两倍加仓，也别只看裸回测。",
+      "start": 164.536,
+      "cueEnd": 171.962,
+      "end": 172.222,
+      "duration": 7.425
+    },
+    {
+      "globalIndex": 26,
+      "chapter": 5,
+      "step": 1,
+      "title": "新手安全边界与结论",
+      "text": "开策略前先判断行情。震荡可以考虑马丁或网格，趋势明显就用趋势策略，方向不明就先休息。",
+      "start": 172.222,
+      "cueEnd": 182.34,
+      "end": 182.6,
+      "duration": 10.119
+    },
+    {
+      "globalIndex": 27,
+      "chapter": 5,
+      "step": 2,
+      "title": "新手安全边界与结论",
+      "text": "记住这句就够了：马丁不是印钞机，它是吃震荡、怕单边的仓位管理方法。",
+      "start": 182.6,
+      "cueEnd": 189.434,
+      "end": 190.234,
+      "duration": 6.834
+    }
+  ]
+}

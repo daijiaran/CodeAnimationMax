@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeanimationmax.local/agent-harness/reviewer-result.schema.json",
+  "title": "Agent Harness Reviewer Result",
+  "type": "object",
+  "required": [
+    "reviewerId",
+    "stage",
+    "mode",
+    "status",
+    "reviewMode",
+    "productionEligible",
+    "evidence",
+    "findings",
+    "requiredFixes",
+    "summary",
+    "generatedAt"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "reviewerId": { "type": "string" },
+    "stage": { "type": "string" },
+    "mode": { "const": "read_only" },
+    "status": { "enum": ["pass", "fail", "blocked"] },
+    "reviewMode": { "enum": ["manual", "external_agent", "fixture_only"] },
+    "productionEligible": { "type": "boolean" },
+    "evidence": { "type": "array", "items": { "type": "string" } },
+    "findings": { "type": "array", "items": { "type": "object" } },
+    "requiredFixes": { "type": "array", "items": { "type": "string" } },
+    "summary": { "type": "string" },
+    "generatedAt": { "type": "string" }
+  }
+}

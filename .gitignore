@@ -1,0 +1,41 @@
+# Runtime outputs
+agent-harness/runs/
+runs/
+
+# Dependencies and package manager caches
+node_modules/
+**/node_modules/
+
+# Build outputs and browser/temp artifacts
+dist/
+**/dist/
+output/
+**/output/
+.tmp/
+**/.tmp/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local secrets and environment files
+.env
+.env.*
+API/*key*
+API/*KEY*
+API/*secret*
+API/*SECRET*
+
+# Generated narration and rendered video/audio outputs
+*.wav
+*.mp4
+*.webm
+content/**/narration.*
+hyperframes/**/assets/narration.*
+presentation/public/generated/**/narration.*
+presentation/dist/generated/**/narration.*
+
+# Keep committed offline fixture placeholder evidence when explicitly present.
+!agent-harness/fixtures/**/hyperframes/assets/narration.mp3

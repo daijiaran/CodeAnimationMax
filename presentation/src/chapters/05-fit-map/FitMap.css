@@ -1,0 +1,114 @@
+.fm-scene {
+  color: var(--text);
+  padding-bottom: var(--subtitle-safe-bottom);
+}
+
+.fm-head {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 42px;
+  align-items: baseline;
+  padding-bottom: 24px;
+  border-bottom: var(--rule-w) var(--rule-style) var(--rule);
+}
+
+.fm-title {
+  margin: 0;
+  font-size: 76px;
+  line-height: 1.06;
+}
+
+.fm-map {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 34px;
+  align-items: stretch;
+  padding-top: 32px;
+}
+
+.fm-column {
+  padding: 30px 34px 24px;
+  display: flex;
+  flex-direction: column;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    scale(var(--collision-scale));
+  transform-origin: var(--collision-origin, bottom center);
+}
+
+.fm-column-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 18px;
+  border-bottom: var(--rule-w) var(--rule-style) var(--rule);
+}
+
+.fm-column-head h3 {
+  margin: 0;
+  font-size: 48px;
+}
+
+.fm-column.is-fit .fm-column-head h3 {
+  color: var(--text);
+}
+
+.fm-column.is-bad .fm-column-head h3 {
+  color: var(--accent);
+}
+
+.fm-items {
+  display: grid;
+  gap: 12px;
+  padding-top: 18px;
+  transition: gap 520ms var(--ease-quart);
+}
+
+.fm-item {
+  display: grid;
+  grid-template-columns: 62px 1fr;
+  gap: 18px;
+  min-height: 88px;
+  padding: 14px 0;
+  border-bottom: var(--rule-w) var(--rule-style) var(--rule);
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(24px);
+  transform-origin: var(--collision-origin, top center);
+  transition:
+    opacity 650ms var(--ease-quart),
+    transform 650ms var(--ease-quart),
+    background 650ms var(--ease-quart);
+}
+
+.fm-item.is-visible {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fm-column.is-bad .fm-item.is-visible {
+  background: var(--accent-soft);
+}
+
+.fm-index {
+  color: var(--text-mute);
+  font-size: 14px;
+  padding-top: 8px;
+}
+
+.fm-item h4 {
+  margin: 0;
+  font-size: 31px;
+  line-height: 1.1;
+}
+
+.fm-item p {
+  margin: 7px 0 0;
+  font-family: var(--font-body);
+  color: var(--text-2);
+  font-size: 22px;
+  line-height: 1.28;
+}

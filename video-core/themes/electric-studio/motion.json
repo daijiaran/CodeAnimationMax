@@ -1,0 +1,49 @@
+{
+  "themeId": "electric-studio",
+  "hyperframesStyleFamily": "Swiss Pulse",
+  "canvasPreference": {
+    "defaultLayoutProfile": "desktop_video",
+    "desktopVideo": {
+      "width": 2560,
+      "height": 1440,
+      "stageHeight": 1300,
+      "captionReserve": 140
+    },
+    "mobileVideo": {
+      "width": 1080,
+      "height": 1920,
+      "contentWindow": {
+        "x": 60,
+        "y": 272,
+        "width": 960,
+        "height": 1280,
+        "aspectRatio": "3:4"
+      }
+    }
+  },
+  "motionMood": {
+    "sceneEntranceOffsetSeconds": 0.16,
+    "entranceDurationSeconds": [
+      0.36,
+      0.7
+    ],
+    "transitionDurationSeconds": [
+      0.42,
+      0.68
+    ],
+    "preferredEases": [
+      "expo.out",
+      "back.out(1.7)",
+      "power4.out"
+    ],
+    "backgroundDepth": "paper-or-rule"
+  },
+  "primitives": [
+    "hf-stage",
+    "hf-scene-content",
+    "hf-title",
+    "hf-hero-number",
+    "hf-card",
+    "hf-subtitle"
+  ]
+}

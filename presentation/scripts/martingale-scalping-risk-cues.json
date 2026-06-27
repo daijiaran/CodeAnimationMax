@@ -1,0 +1,457 @@
+[
+  {
+    "chapter": 0,
+    "step": 0,
+    "title": "收益错觉先打破",
+    "text": "马丁剥头皮，看着稳，其实把亏损往后拖。",
+    "animationTrigger": {
+      "kind": "split",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["看着稳", "亏损"],
+      "intensity": 0.76
+    }
+  },
+  {
+    "chapter": 0,
+    "step": 1,
+    "title": "收益错觉先打破",
+    "text": "马丁的做法是：方向错了，还继续加仓。",
+    "animationTrigger": {
+      "kind": "reveal",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["方向错了", "继续加仓"],
+      "intensity": 0.66
+    }
+  },
+  {
+    "chapter": 0,
+    "step": 2,
+    "title": "收益错觉先打破",
+    "text": "剥头皮只赚很小波动，快进快出。",
+    "animationTrigger": {
+      "kind": "number-roll",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["小波动", "快进快出"],
+      "intensity": 0.78
+    }
+  },
+  {
+    "chapter": 0,
+    "step": 3,
+    "title": "收益错觉先打破",
+    "text": "合在一起，就是越跌越买，等小反弹出场。",
+    "animationTrigger": {
+      "kind": "glow",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["越跌越买", "小反弹", "出场"],
+      "intensity": 0.7
+    }
+  },
+  {
+    "chapter": 0,
+    "step": 4,
+    "title": "收益错觉先打破",
+    "text": "它的诱惑是小止盈；真正问题是大扛单。",
+    "animationTrigger": {
+      "kind": "split",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["小止盈", "大扛单"],
+      "intensity": 0.72
+    }
+  },
+  {
+    "chapter": 1,
+    "step": 0,
+    "title": "它到底怎么运行",
+    "text": "例子：本金 10,000，BTC 60,000，先买 1,000。",
+    "animationTrigger": {
+      "kind": "number-roll",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["10,000", "60,000", "1,000"],
+      "intensity": 0.82
+    }
+  },
+  {
+    "chapter": 1,
+    "step": 1,
+    "title": "它到底怎么运行",
+    "text": "价格跌了，不止损，继续往下补。",
+    "animationTrigger": {
+      "kind": "shake",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["跌了", "不止损"],
+      "intensity": 0.7
+    }
+  },
+  {
+    "chapter": 1,
+    "step": 2,
+    "title": "它到底怎么运行",
+    "text": "每层翻倍：1,000、2,000、4,000。",
+    "animationTrigger": {
+      "kind": "number-roll",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["翻倍", "1,000", "2,000", "4,000"],
+      "intensity": 0.84
+    }
+  },
+  {
+    "chapter": 1,
+    "step": 3,
+    "title": "它到底怎么运行",
+    "text": "买得越多，平均成本看起来越低。",
+    "animationTrigger": {
+      "kind": "slide-in",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["平均成本", "越低"],
+      "intensity": 0.62
+    }
+  },
+  {
+    "chapter": 1,
+    "step": 4,
+    "title": "它到底怎么运行",
+    "text": "价格不用回起点，只要回到均价上方就止盈。",
+    "animationTrigger": {
+      "kind": "glow",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["不用回起点", "止盈"],
+      "intensity": 0.68
+    }
+  },
+  {
+    "chapter": 1,
+    "step": 5,
+    "title": "它到底怎么运行",
+    "text": "所以它像在等一次小回抽。",
+    "animationTrigger": {
+      "kind": "pulse",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["小回抽"],
+      "intensity": 0.58
+    }
+  },
+  {
+    "chapter": 2,
+    "step": 0,
+    "title": "31,000 仓位只为 12.39",
+    "text": "规则：每跌 0.2% 加仓，翻 2 倍，最多 5 层。",
+    "animationTrigger": {
+      "kind": "number-roll",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["0.2%", "2 倍", "5 层"],
+      "intensity": 0.86
+    }
+  },
+  {
+    "chapter": 2,
+    "step": 1,
+    "title": "31,000 仓位只为 12.39",
+    "text": "前三层：60,000、59,880、59,760.24。",
+    "animationTrigger": {
+      "kind": "number-roll",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["60,000", "59,880", "59,760.24"],
+      "intensity": 0.82
+    }
+  },
+  {
+    "chapter": 2,
+    "step": 2,
+    "title": "31,000 仓位只为 12.39",
+    "text": "第四层 8,000，第五层 16,000。",
+    "animationTrigger": {
+      "kind": "number-roll",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["8,000", "16,000"],
+      "intensity": 0.84
+    }
+  },
+  {
+    "chapter": 2,
+    "step": 3,
+    "title": "31,000 仓位只为 12.39",
+    "text": "五层后，仓位 31,000，是本金 3.1 倍。",
+    "animationTrigger": {
+      "kind": "number-roll",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["31,000", "3.1 倍"],
+      "intensity": 0.88
+    }
+  },
+  {
+    "chapter": 2,
+    "step": 4,
+    "title": "31,000 仓位只为 12.39",
+    "text": "均价 59,621.33，止盈约 59,692.87。",
+    "animationTrigger": {
+      "kind": "number-roll",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["59,621.33", "59,692.87"],
+      "intensity": 0.82
+    }
+  },
+  {
+    "chapter": 2,
+    "step": 5,
+    "title": "31,000 仓位只为 12.39",
+    "text": "扣掉手续费，净利润只剩 12.39。",
+    "animationTrigger": {
+      "kind": "number-roll",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["手续费", "12.39"],
+      "intensity": 0.9
+    }
+  },
+  {
+    "chapter": 2,
+    "step": 6,
+    "title": "31,000 仓位只为 12.39",
+    "text": "为了赚 12.39，却扛着 31,000 仓位。",
+    "animationTrigger": {
+      "kind": "glow",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["12.39", "31,000", "扛着"],
+      "intensity": 0.84
+    }
+  },
+  {
+    "chapter": 3,
+    "step": 0,
+    "title": "小赢和大亏不是一个量级",
+    "text": "左边是小赚，右边才是风险。",
+    "animationTrigger": {
+      "kind": "reveal",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["小赚", "风险"],
+      "intensity": 0.64
+    }
+  },
+  {
+    "chapter": 3,
+    "step": 1,
+    "title": "小赢和大亏不是一个量级",
+    "text": "再跌 0.2%，可能亏 138.59。",
+    "animationTrigger": {
+      "kind": "shake",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["0.2%", "138.59"],
+      "intensity": 0.82
+    }
+  },
+  {
+    "chapter": 3,
+    "step": 2,
+    "title": "小赢和大亏不是一个量级",
+    "text": "再跌 1%，可能亏 386.07。",
+    "animationTrigger": {
+      "kind": "shake",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["1%", "386.07"],
+      "intensity": 0.84
+    }
+  },
+  {
+    "chapter": 3,
+    "step": 3,
+    "title": "小赢和大亏不是一个量级",
+    "text": "跌 2% 亏 695.43，跌 3% 亏 1,004.79。",
+    "animationTrigger": {
+      "kind": "shake",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["2%", "3%", "1,004.79"],
+      "intensity": 0.9
+    }
+  },
+  {
+    "chapter": 3,
+    "step": 4,
+    "title": "小赢和大亏不是一个量级",
+    "text": "小赚 12，可能换来一次亏 1,000。",
+    "animationTrigger": {
+      "kind": "split",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["12", "1,000"],
+      "intensity": 0.86
+    }
+  },
+  {
+    "chapter": 3,
+    "step": 5,
+    "title": "小赢和大亏不是一个量级",
+    "text": "它不是不亏，只是把亏损攒到最后。",
+    "animationTrigger": {
+      "kind": "glow",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["不是不亏", "亏损"],
+      "intensity": 0.82
+    }
+  },
+  {
+    "chapter": 4,
+    "step": 0,
+    "title": "高频会放大尾部风险",
+    "text": "震荡时，一轮赚 10 到 20，看着很舒服。",
+    "animationTrigger": {
+      "kind": "number-roll",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["10", "20", "舒服"],
+      "intensity": 0.72
+    }
+  },
+  {
+    "chapter": 4,
+    "step": 1,
+    "title": "高频会放大尾部风险",
+    "text": "但单边下跌、消息、滑点，会让它突然失控。",
+    "animationTrigger": {
+      "kind": "shake",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["单边下跌", "滑点", "失控"],
+      "intensity": 0.84
+    }
+  },
+  {
+    "chapter": 4,
+    "step": 2,
+    "title": "高频会放大尾部风险",
+    "text": "简化看：连续 5 次不利，概率是 3.125%。",
+    "animationTrigger": {
+      "kind": "number-roll",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["5 次", "3.125%"],
+      "intensity": 0.86
+    }
+  },
+  {
+    "chapter": 4,
+    "step": 3,
+    "title": "高频会放大尾部风险",
+    "text": "做 200 轮，碰上一次的概率接近 99.8%。",
+    "animationTrigger": {
+      "kind": "number-roll",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["200", "99.8%"],
+      "intensity": 0.9
+    }
+  },
+  {
+    "chapter": 4,
+    "step": 4,
+    "title": "高频会放大尾部风险",
+    "text": "次数越多，尾部风险越容易到来。",
+    "animationTrigger": {
+      "kind": "glow",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["次数", "尾部风险"],
+      "intensity": 0.78
+    }
+  },
+  {
+    "chapter": 5,
+    "step": 0,
+    "title": "能不能用，先看边界",
+    "text": "可以研究，但先写死最大层数和最大亏损。",
+    "animationTrigger": {
+      "kind": "reveal",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["最大层数", "最大亏损"],
+      "intensity": 0.74
+    }
+  },
+  {
+    "chapter": 5,
+    "step": 1,
+    "title": "能不能用，先看边界",
+    "text": "还要低杠杆，只做高流动性，并算上费用。",
+    "animationTrigger": {
+      "kind": "reveal",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["低杠杆", "高流动性", "费用"],
+      "intensity": 0.72
+    }
+  },
+  {
+    "chapter": 5,
+    "step": 2,
+    "title": "能不能用，先看边界",
+    "text": "别把浮亏当没亏。仓位还在，风险就在。",
+    "animationTrigger": {
+      "kind": "shake",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["浮亏", "风险"],
+      "intensity": 0.82
+    }
+  },
+  {
+    "chapter": 5,
+    "step": 3,
+    "title": "能不能用，先看边界",
+    "text": "看策略别只看胜率，还要看最大浮亏和仓位。",
+    "animationTrigger": {
+      "kind": "glow",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["胜率", "最大浮亏", "仓位"],
+      "intensity": 0.84
+    }
+  },
+  {
+    "chapter": 5,
+    "step": 4,
+    "title": "能不能用，先看边界",
+    "text": "它不是稳赚，而是用更大仓位换出场机会。",
+    "animationTrigger": {
+      "kind": "split",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["不是稳赚", "更大仓位"],
+      "intensity": 0.82
+    }
+  },
+  {
+    "chapter": 5,
+    "step": 5,
+    "title": "能不能用，先看边界",
+    "text": "记住：赚小波动，扛单边风险。",
+    "animationTrigger": {
+      "kind": "glow",
+      "delaySeconds": 0,
+      "durationSeconds": 0,
+      "matchKeywords": ["小波动", "单边风险"],
+      "intensity": 0.88
+    }
+  }
+]

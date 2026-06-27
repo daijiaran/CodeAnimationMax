@@ -1,0 +1,120 @@
+/* ─────────────────────────────────────────────────────────────────────
+ * Theme · monochrome-print
+ *   Quiet refined print magazine — Monocle / Wallpaper / MIT Press.
+ *   Off-white, ink-black serif body (Source Serif), single deep ink-blue
+ *   accent. Hairlines (1px) only. Generous stage padding. Hero numbers
+ *   are tabular figures in italic Source Serif. No decoration — purity.
+ *
+ *   character knobs:
+ *     • hero numbers   — italic Source Serif, tabular figures, very tight
+ *     • rule           — 1px hairline solid (refined ink)
+ *     • card           — 4px tiny radius (refined corner cue)
+ *     • surface        — clean (NO pattern, NO vignette)
+ *     • motion         — extra-quiet, longer durations
+ * ───────────────────────────────────────────────────────────────────── */
+:root {
+  /* ─── palette ─── */
+  --shell:        #e8e3d8;
+  --surface:      #fbf9f4;
+  --surface-2:    #ffffff;
+  --surface-3:    #f0ebde;
+  --text:         #0e1418;
+  --text-2:       #1f2a32;
+  --text-mute:    #6b7178;
+  --text-faint:   #a8aeb4;
+  --rule:         #c9c5b8;
+  --accent:       #1a3a8c;             /* deep ink-blue */
+  --accent-soft:  rgba(26, 58, 140, 0.08);
+  --accent-glow:  rgba(26, 58, 140, 0.25);
+
+  /* ─── fonts ─── */
+  --font-display-cn: "Noto Serif SC", "Source Han Serif SC", serif;
+  --font-display-en: "Source Serif 4", "Source Serif Pro", "EB Garamond", "Times New Roman", serif;
+  --font-body:       "Source Serif 4", "Source Serif Pro", "Noto Serif SC", serif;
+  --font-mono:       "JetBrains Mono", "SF Mono", ui-monospace, monospace;
+  --font-features:   "ss01", "tnum", "lnum", "kern";
+
+  /* ─── motion: extra quiet ─── */
+  --dur-base:       750ms;
+  --dur-slow:       1200ms;
+  --dur-cinematic:  1700ms;
+
+  /* ─── design identity: refined print ─── */
+  --r-card:        var(--r-xs);        /* 4px — barely-there refinement */
+  --r-stage:       0;
+  --rule-w:        1px;
+  --rule-style:    solid;
+  --hero-num-font:    var(--font-display-en);
+  --hero-num-style:   italic;
+  --hero-num-weight:  500;
+  --hero-num-track:   -0.03em;
+  --stage-pad-x:   140px;              /* generous = refined */
+  --stage-pad-y:   100px;
+  --card-shadow:
+    0 1px 0 var(--rule),
+    0 16px 40px rgba(20, 30, 40, 0.06);
+  --shadow-stage:
+    0 60px 160px rgba(20, 30, 40, 0.20),
+    0 0 0 1px rgba(0, 0, 0, 0.04);
+  /* SIGNATURE: NO surface-pattern, NO vignette — purity. */
+}
+
+
+/* HyperFrames bridge primitives generated from the legacy theme token contract. */
+.hf-stage {
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-body);
+  overflow: hidden;
+}
+
+.hf-scene-content {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.hf-kicker,
+.hf-label {
+  font-family: var(--font-mono);
+  color: var(--text-mute);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hf-title {
+  color: var(--text);
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.hf-hero-number {
+  color: var(--accent);
+  font-family: var(--hero-num-font, var(--font-display-en));
+  font-style: var(--hero-num-style, normal);
+  font-weight: var(--hero-num-weight, 800);
+  font-variant-numeric: tabular-nums;
+}
+
+.hf-card {
+  background: var(--surface-2);
+  border: var(--rule-w, 1px) var(--rule-style, solid) var(--rule);
+  border-radius: var(--r-card, 8px);
+  box-shadow: var(--card-shadow, none);
+}
+
+.hf-rule {
+  height: var(--rule-w, 1px);
+  background: var(--rule);
+}
+
+.hf-subtitle {
+  color: var(--text);
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  border-top: var(--rule-w, 1px) var(--rule-style, solid) var(--accent);
+  font-family: var(--font-body);
+}

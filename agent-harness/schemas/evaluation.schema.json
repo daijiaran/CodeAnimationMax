@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeanimationmax.local/agent-harness/evaluation.schema.json",
+  "title": "Agent Harness Evaluation",
+  "type": "object",
+  "required": [
+    "name",
+    "version",
+    "status",
+    "score",
+    "severity",
+    "checks",
+    "evidence",
+    "inputFiles",
+    "outputFile",
+    "generatedAt"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "name": { "type": "string" },
+    "version": { "type": "string" },
+    "status": { "enum": ["pass", "fail", "warning", "blocked", "error"] },
+    "score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "severity": { "enum": ["info", "warning", "gate"] },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "status", "severity", "evidence", "suggestedFix"],
+        "additionalProperties": true,
+        "properties": {
+          "id": { "type": "string" },
+          "status": { "enum": ["pass", "fail", "warning", "blocked", "error"] },
+          "severity": { "enum": ["info", "warning", "gate"] },
+          "evidence": { "type": "string" },
+          "suggestedFix": { "type": "string" }
+        }
+      }
+    },
+    "evidence": { "type": "object" },
+    "inputFiles": { "type": "array", "items": { "type": "string" } },
+    "outputFile": { "type": ["string", "null"] },
+    "generatedAt": { "type": "string" }
+  }
+}

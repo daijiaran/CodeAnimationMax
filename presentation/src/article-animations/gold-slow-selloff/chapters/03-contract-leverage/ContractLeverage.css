@@ -1,0 +1,145 @@
+.gss-lev-scene {
+  color: var(--text);
+}
+
+.gss-lev-window {
+  position: absolute;
+  left: var(--content-window-x);
+  top: var(--content-window-y);
+  width: var(--content-window-width);
+  height: var(--content-window-height);
+  display: flex;
+  flex-direction: column;
+  padding: 42px 48px 168px;
+  z-index: 3;
+}
+
+.gss-lev-contract {
+  margin-top: 58px;
+  min-height: 318px;
+  padding: 34px;
+  display: grid;
+  align-content: center;
+  background: var(--surface-2);
+  border-top: var(--bw-4) solid var(--accent);
+}
+
+.gss-lev-contract strong {
+  color: var(--accent);
+  font-size: 186px;
+}
+
+.gss-lev-contract em {
+  color: var(--text-2);
+  font-family: var(--font-body);
+  font-size: 42px;
+  font-style: normal;
+}
+
+.gss-lev-ledger {
+  display: grid;
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.gss-lev-row {
+  padding: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  opacity: 0.22;
+  transform: translateY(22px);
+  transition: opacity 650ms var(--ease-quart), transform 650ms var(--ease-quart);
+}
+
+.gss-lev-row.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gss-lev-row .label-mono {
+  grid-column: 1 / -1;
+}
+
+.gss-lev-row div {
+  display: grid;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: var(--rule-w) var(--rule-style) var(--rule);
+}
+
+.gss-lev-row b {
+  color: var(--text-mute);
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.gss-lev-row strong {
+  color: var(--accent);
+  font-family: var(--font-display-en);
+  font-size: 42px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 0.95;
+  font-variant-numeric: tabular-nums;
+}
+
+.gss-lev-pressure {
+  margin-top: 26px;
+  display: grid;
+  gap: 14px;
+  opacity: 0;
+  transform: translateX(24px);
+  transition: opacity 700ms var(--ease-quart), transform 700ms var(--ease-quart);
+}
+
+.gss-lev-pressure.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.gss-lev-pressure-row {
+  display: grid;
+  grid-template-columns: 74px 1fr;
+  gap: 16px;
+  align-items: center;
+  color: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: 19px;
+}
+
+.gss-lev-pressure-row i {
+  height: 28px;
+  background:
+    linear-gradient(to right, var(--accent) calc(var(--gss-lev-fill) * 100%), var(--surface-3) 0);
+}
+
+.gss-lev-close {
+  margin-top: auto;
+  min-height: 96px;
+  display: grid;
+  place-items: center;
+  padding: 0 26px;
+  background: var(--surface-3);
+  border-top: var(--bw-4) solid var(--accent);
+  color: var(--text);
+  font-size: 34px;
+  font-weight: 800;
+  text-align: center;
+  opacity: 0;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(22px)
+    scale(var(--collision-scale));
+  transform-origin: var(--collision-origin, bottom center);
+  transition: opacity 680ms var(--ease-quart);
+}
+
+.gss-lev-close.is-visible {
+  opacity: 1;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(0)
+    scale(var(--collision-scale));
+}

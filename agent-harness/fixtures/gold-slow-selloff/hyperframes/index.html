@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>gold-slow-selloff HyperFrames</title>
+    <link rel="stylesheet" href="theme/hyperframes.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      [data-composition-id="gold-slow-selloff"] {
+        width: 1080px;
+        height: 1920px;
+        position: relative;
+        overflow: hidden;
+        background: var(--surface);
+        color: var(--text);
+        font-family: var(--font-body);
+      }
+
+      .video-root {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+      }
+
+      .background-grid {
+        position: absolute;
+        inset: 0;
+        background:
+          linear-gradient(180deg, color-mix(in srgb, var(--accent) 12%, transparent), transparent 42%),
+          var(--surface-pattern, none);
+        background-size: auto, var(--surface-pattern-size, auto);
+        opacity: 0.5;
+      }
+
+      .content-window {
+        position: absolute;
+        left: 60px;
+        top: 272px;
+        width: 960px;
+        height: 1280px;
+        overflow: hidden;
+      }
+
+      .scene {
+        position: absolute;
+        inset: 0;
+        display: grid;
+      }
+
+      .scene-content {
+        width: 100%;
+        height: 100%;
+        padding: 54px 54px 130px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+      }
+
+      .scene-meta {
+        font-size: 20px;
+      }
+
+      .scene-title {
+        margin: 0;
+        max-width: 820px;
+        font-size: 74px;
+        line-height: 1.04;
+      }
+
+      .scene-visual {
+        position: relative;
+        min-height: 430px;
+        margin-top: 8px;
+        border-top: var(--rule-w, 1px) var(--rule-style, solid) var(--rule);
+        border-bottom: var(--rule-w, 1px) var(--rule-style, solid) var(--rule);
+      }
+
+      .hero-number {
+        position: absolute;
+        left: 24px;
+        top: 32px;
+        font-size: 180px;
+        line-height: 0.9;
+      }
+
+      .market-line {
+        position: absolute;
+        left: 34px;
+        right: 34px;
+        bottom: 76px;
+        height: 8px;
+        background: var(--accent);
+        transform-origin: left center;
+      }
+
+      .pressure {
+        position: absolute;
+        width: 172px;
+        height: 172px;
+        border: var(--rule-w, 1px) var(--rule-style, solid) var(--rule);
+        background: var(--surface-2);
+      }
+
+      .pressure-a { right: 72px; top: 64px; }
+      .pressure-b { right: 172px; top: 164px; background: var(--accent-soft); }
+      .pressure-c { right: 272px; top: 264px; }
+
+      .scene-points {
+        display: grid;
+        gap: 16px;
+        margin: auto 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .scene-points li {
+        padding: 20px 22px;
+        background: var(--surface-2);
+        border-top: var(--rule-w, 1px) var(--rule-style, solid) var(--rule);
+        color: var(--text-2);
+        font-size: 28px;
+        line-height: 1.28;
+      }
+
+      .caption {
+        position: absolute;
+        left: 80px;
+        bottom: 138px;
+        width: 920px;
+        min-height: 96px;
+        box-sizing: border-box;
+        display: grid;
+        place-items: center;
+        padding: 16px 28px;
+        font-size: 44px;
+        font-weight: 800;
+        line-height: 1.18;
+        text-align: center;
+        z-index: 20;
+      }
+
+      .scene-transition {
+        position: absolute;
+        inset: 0;
+        z-index: 12;
+        pointer-events: none;
+        background: var(--accent);
+        transform: translateX(-105%);
+      }
+    </style>
+  </head>
+  <body>
+    <div data-composition-id="gold-slow-selloff" data-start="0" data-duration="100.391" data-width="1080" data-height="1920">
+      <audio id="narration" data-start="0" data-duration="100.391" data-track-index="10" src="assets/narration.mp3" data-volume="1"></audio>
+      <div class="video-root hf-stage">
+        <div class="background-grid" data-layout-ignore></div>
+        <div class="content-window">
+        <section class="scene scene-coldopen" data-scene="scene-01">
+          <div class="scene-content">
+            <div class="scene-meta hf-label">CHAPTER 1</div>
+            <h1 class="scene-title hf-title">阴跌比暴跌更磨人</h1>
+            <div class="scene-visual" aria-hidden="true">
+              <span class="hero-number hf-hero-number">01</span>
+              <span class="market-line"></span>
+              <span class="pressure pressure-a"></span>
+              <span class="pressure pressure-b"></span>
+              <span class="pressure pressure-c"></span>
+            </div>
+            <ul class="scene-points">
+              <li>最近黄金这走势，两个字，磨人。</li>
+              <li>很多人不是被一根线打懵的。</li>
+              <li>它不是一根大阴线砸下来。</li>
+              <li>而是每天阴跌一点，再磨一点。</li>
+            </ul>
+          </div>
+        </section>
+        <section class="scene scene-board" data-scene="scene-02">
+          <div class="scene-content">
+            <div class="scene-meta hf-label">CHAPTER 2</div>
+            <h1 class="scene-title hf-title">盘面数据先摆出来</h1>
+            <div class="scene-visual" aria-hidden="true">
+              <span class="hero-number hf-hero-number">6</span>
+              <span class="market-line"></span>
+              <span class="pressure pressure-a"></span>
+              <span class="pressure pressure-b"></span>
+              <span class="pressure pressure-c"></span>
+            </div>
+            <ul class="scene-points">
+              <li>先看盘面，别只看情绪。</li>
+              <li>6月22日，前月黄金收4181.90美元。</li>
+              <li>这一天跌了1%。</li>
+              <li>而且已经连续第二个交易日下跌。</li>
+            </ul>
+          </div>
+        </section>
+        <section class="scene scene-leverage" data-scene="scene-03">
+          <div class="scene-content">
+            <div class="scene-meta hf-label">CHAPTER 3</div>
+            <h1 class="scene-title hf-title">一手100盎司的杠杆账</h1>
+            <div class="scene-visual" aria-hidden="true">
+              <span class="hero-number hf-hero-number">100</span>
+              <span class="market-line"></span>
+              <span class="pressure pressure-a"></span>
+              <span class="pressure pressure-b"></span>
+              <span class="pressure pressure-c"></span>
+            </div>
+            <ul class="scene-points">
+              <li>这就不是小波动了。</li>
+              <li>这是高位资产的系统性回吐。</li>
+              <li>CME写得很清楚。</li>
+              <li>标准黄金期货，一手是100盎司。</li>
+            </ul>
+          </div>
+        </section>
+        <section class="scene scene-macro" data-scene="scene-04">
+          <div class="scene-content">
+            <div class="scene-meta hf-label">CHAPTER 4</div>
+            <h1 class="scene-title hf-title">宏观背景在压估值</h1>
+            <div class="scene-visual" aria-hidden="true">
+              <span class="hero-number hf-hero-number">4872.9</span>
+              <span class="market-line"></span>
+              <span class="pressure pressure-a"></span>
+              <span class="pressure pressure-b"></span>
+              <span class="pressure pressure-c"></span>
+            </div>
+            <ul class="scene-points">
+              <li>再看宏观，WGC报告也给了背景。</li>
+              <li>一季度LBMA均价到4872.9美元。</li>
+              <li>1月高点还摸到5405美元。</li>
+              <li>但高位之后，回调已经很明显。</li>
+            </ul>
+          </div>
+        </section>
+        <section class="scene scene-warning" data-scene="scene-05">
+          <div class="scene-content">
+            <div class="scene-meta hf-label">CHAPTER 5</div>
+            <h1 class="scene-title hf-title">别把仓位做成单边赌局</h1>
+            <div class="scene-visual" aria-hidden="true">
+              <span class="hero-number hf-hero-number">05</span>
+              <span class="market-line"></span>
+              <span class="pressure pressure-a"></span>
+              <span class="pressure pressure-b"></span>
+              <span class="pressure pressure-c"></span>
+            </div>
+            <ul class="scene-points">
+              <li>所以这波黄金，危险不只在价格。</li>
+              <li>真正危险，是仓位成了单边赌局。</li>
+              <li>黄金可以做配置，也可以避险。</li>
+              <li>但别把它当成只涨神话。</li>
+            </ul>
+          </div>
+        </section>
+        <section class="scene scene-closing" data-scene="scene-06">
+          <div class="scene-content">
+            <div class="scene-meta hf-label">CHAPTER 6</div>
+            <h1 class="scene-title hf-title">收尾金句和风险提示</h1>
+            <div class="scene-visual" aria-hidden="true">
+              <span class="hero-number hf-hero-number">06</span>
+              <span class="market-line"></span>
+              <span class="pressure pressure-a"></span>
+              <span class="pressure pressure-b"></span>
+              <span class="pressure pressure-c"></span>
+            </div>
+            <ul class="scene-points">
+              <li>最后一句，送给被黄金磨麻的人。</li>
+              <li>真正让人爆仓的。</li>
+              <li>往往不是那一根大阴线。</li>
+              <li>而是你以为它还会涨的。</li>
+            </ul>
+          </div>
+        </section>
+        </div>
+        <div class="scene-transition" data-layout-ignore></div>
+      <div id="caption-0" class="caption hf-subtitle" data-start="0" data-duration="3.125" data-track-index="20">最近黄金这走势，两个字，磨人。</div>
+      <div id="caption-1" class="caption hf-subtitle" data-start="3.305" data-duration="2.023" data-track-index="20">很多人不是被一根线打懵的。</div>
+      <div id="caption-2" class="caption hf-subtitle" data-start="5.508" data-duration="1.543" data-track-index="20">它不是一根大阴线砸下来。</div>
+      <div id="caption-3" class="caption hf-subtitle" data-start="7.231" data-duration="1.971" data-track-index="20">而是每天阴跌一点，再磨一点。</div>
+      <div id="caption-4" class="caption hf-subtitle" data-start="9.382" data-duration="1.352" data-track-index="20">你以为自己是在等回本。</div>
+      <div id="caption-5" class="caption hf-subtitle" data-start="10.914" data-duration="1.886" data-track-index="20">结果等来的，是保证金告急。</div>
+      <div id="caption-6" class="caption hf-subtitle" data-start="12.98" data-duration="1.948" data-track-index="20">先看盘面，别只看情绪。</div>
+      <div id="caption-7" class="caption hf-subtitle" data-start="15.108" data-duration="3.320" data-track-index="20">6月22日，前月黄金收4181.90美元。</div>
+      <div id="caption-8" class="caption hf-subtitle" data-start="18.608" data-duration="1.088" data-track-index="20">这一天跌了1%。</div>
+      <div id="caption-9" class="caption hf-subtitle" data-start="19.876" data-duration="1.778" data-track-index="20">而且已经连续第二个交易日下跌。</div>
+      <div id="caption-10" class="caption hf-subtitle" data-start="21.834" data-duration="3.805" data-track-index="20">6月23日早盘，前月报4129.10美元。</div>
+      <div id="caption-11" class="caption hf-subtitle" data-start="25.819" data-duration="2.551" data-track-index="20">也就是，4200关口被打穿了。</div>
+      <div id="caption-12" class="caption hf-subtitle" data-start="28.55" data-duration="2.470" data-track-index="20">更关键的是，从5405高点算。</div>
+      <div id="caption-13" class="caption hf-subtitle" data-start="31.2" data-duration="1.838" data-track-index="20">黄金已经回撤约23%。</div>
+      <div id="caption-14" class="caption hf-subtitle" data-start="33.218" data-duration="0.903" data-track-index="20">这就不是小波动了。</div>
+      <div id="caption-15" class="caption hf-subtitle" data-start="34.301" data-duration="2.010" data-track-index="20">这是高位资产的系统性回吐。</div>
+      <div id="caption-16" class="caption hf-subtitle" data-start="36.491" data-duration="1.250" data-track-index="20">CME写得很清楚。</div>
+      <div id="caption-17" class="caption hf-subtitle" data-start="37.921" data-duration="2.398" data-track-index="20">标准黄金期货，一手是100盎司。</div>
+      <div id="caption-18" class="caption hf-subtitle" data-start="40.499" data-duration="1.472" data-track-index="20">金价每跌10美元。</div>
+      <div id="caption-19" class="caption hf-subtitle" data-start="42.151" data-duration="1.685" data-track-index="20">一手就是1000美元浮亏。</div>
+      <div id="caption-20" class="caption hf-subtitle" data-start="44.016" data-duration="1.147" data-track-index="20">如果跌100美元。</div>
+      <div id="caption-21" class="caption hf-subtitle" data-start="45.343" data-duration="2.130" data-track-index="20">一手就是1万美元浮亏。</div>
+      <div id="caption-22" class="caption hf-subtitle" data-start="47.653" data-duration="1.578" data-track-index="20">三手五手往上一叠。</div>
+      <div id="caption-23" class="caption hf-subtitle" data-start="49.411" data-duration="2.326" data-track-index="20">阴跌比暴跌，更容易把人磨爆。</div>
+      <div id="caption-24" class="caption hf-subtitle" data-start="51.917" data-duration="2.712" data-track-index="20">再看宏观，WGC报告也给了背景。</div>
+      <div id="caption-25" class="caption hf-subtitle" data-start="54.809" data-duration="3.964" data-track-index="20">一季度LBMA均价到4872.9美元。</div>
+      <div id="caption-26" class="caption hf-subtitle" data-start="58.953" data-duration="3.057" data-track-index="20">1月高点还摸到5405美元。</div>
+      <div id="caption-27" class="caption hf-subtitle" data-start="62.19" data-duration="1.976" data-track-index="20">但高位之后，回调已经很明显。</div>
+      <div id="caption-28" class="caption hf-subtitle" data-start="64.346" data-duration="2.588" data-track-index="20">经济放缓，利率继续下行。</div>
+      <div id="caption-29" class="caption hf-subtitle" data-start="67.114" data-duration="1.930" data-track-index="20">这种环境，对黄金还有支撑。</div>
+      <div id="caption-30" class="caption hf-subtitle" data-start="69.224" data-duration="1.364" data-track-index="20">但如果增长更强。</div>
+      <div id="caption-31" class="caption hf-subtitle" data-start="70.768" data-duration="1.813" data-track-index="20">美元更强，利率更高。</div>
+      <div id="caption-32" class="caption hf-subtitle" data-start="72.761" data-duration="1.103" data-track-index="20">黄金就会被压下去。</div>
+      <div id="caption-33" class="caption hf-subtitle" data-start="74.044" data-duration="2.280" data-track-index="20">所以这波黄金，危险不只在价格。</div>
+      <div id="caption-34" class="caption hf-subtitle" data-start="76.504" data-duration="2.438" data-track-index="20">真正危险，是仓位成了单边赌局。</div>
+      <div id="caption-35" class="caption hf-subtitle" data-start="79.122" data-duration="2.303" data-track-index="20">黄金可以做配置，也可以避险。</div>
+      <div id="caption-36" class="caption hf-subtitle" data-start="81.605" data-duration="1.606" data-track-index="20">但别把它当成只涨神话。</div>
+      <div id="caption-37" class="caption hf-subtitle" data-start="83.391" data-duration="2.343" data-track-index="20">方向看对，仓位错了，照样亏。</div>
+      <div id="caption-38" class="caption hf-subtitle" data-start="85.914" data-duration="2.611" data-track-index="20">节奏踩错，阴跌比暴跌更伤。</div>
+      <div id="caption-39" class="caption hf-subtitle" data-start="88.705" data-duration="2.224" data-track-index="20">最后一句，送给被黄金磨麻的人。</div>
+      <div id="caption-40" class="caption hf-subtitle" data-start="91.109" data-duration="1.282" data-track-index="20">真正让人爆仓的。</div>
+      <div id="caption-41" class="caption hf-subtitle" data-start="92.571" data-duration="1.344" data-track-index="20">往往不是那一根大阴线。</div>
+      <div id="caption-42" class="caption hf-subtitle" data-start="94.095" data-duration="1.538" data-track-index="20">而是你以为它还会涨的。</div>
+      <div id="caption-43" class="caption hf-subtitle" data-start="95.813" data-duration="1.253" data-track-index="20">那一整段阴跌。</div>
+      <div id="caption-44" class="caption hf-subtitle" data-start="97.246" data-duration="2.345" data-track-index="20">仅供内容创作，不构成投资建议。</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const scenes = [{"id":"scene-01","start":0,"end":12.98,"selector":"[data-scene=\"scene-01\"]"},{"id":"scene-02","start":12.98,"end":33.218,"selector":"[data-scene=\"scene-02\"]"},{"id":"scene-03","start":33.218,"end":51.917,"selector":"[data-scene=\"scene-03\"]"},{"id":"scene-04","start":51.917,"end":74.044,"selector":"[data-scene=\"scene-04\"]"},{"id":"scene-05","start":74.044,"end":88.705,"selector":"[data-scene=\"scene-05\"]"},{"id":"scene-06","start":88.705,"end":100.391,"selector":"[data-scene=\"scene-06\"]"}];
+      const tl = gsap.timeline({ paused: true });
+
+      scenes.forEach((scene, index) => {
+        const selector = scene.selector;
+        const duration = scene.end - scene.start;
+        const transitionAt = Math.max(scene.start + duration - 0.64, scene.start + 0.3);
+
+        tl.set(selector, { opacity: 0 }, 0);
+        tl.set(selector, { opacity: 1 }, scene.start);
+        tl.from(selector + " .scene-meta", { y: 28, opacity: 0, duration: 0.46, ease: "power3.out" }, scene.start + 0.16);
+        tl.from(selector + " .scene-title", { y: 46, opacity: 0, duration: 0.68, ease: "expo.out" }, scene.start + 0.24);
+        tl.from(selector + " .hero-number", { scale: 0.76, opacity: 0, duration: 0.7, ease: "back.out(1.6)" }, scene.start + 0.38);
+        tl.from(selector + " .market-line", { scaleX: 0, duration: 0.86, ease: "power4.out" }, scene.start + 0.48);
+        tl.from(selector + " .pressure", { y: 42, opacity: 0, stagger: 0.12, duration: 0.56, ease: "power2.out" }, scene.start + 0.62);
+        tl.from(selector + " .scene-points li", { x: 34, opacity: 0, stagger: 0.11, duration: 0.46, ease: "power3.out" }, scene.start + 0.92);
+
+        if (index < scenes.length - 1) {
+          tl.fromTo(".scene-transition", { xPercent: -105 }, { xPercent: 0, duration: 0.32, ease: "power3.in" }, transitionAt);
+          tl.set(selector, { opacity: 0 }, transitionAt + 0.33);
+          tl.to(".scene-transition", { xPercent: 105, duration: 0.34, ease: "power3.out" }, transitionAt + 0.34);
+        }
+      });
+
+      tl.to(".video-root", { opacity: 0, duration: 0.5, ease: "power2.in" }, 99.84100000000001);
+      window.__timelines["gold-slow-selloff"] = tl;
+    </script>
+  </body>
+</html>

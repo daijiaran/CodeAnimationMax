@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "policyId": "default",
+  "mode": "default",
+  "allowNetwork": false,
+  "allowRealMiniMax": false,
+  "allowRender": false,
+  "allowedReadPaths": [
+    "agent-harness/**",
+    "content/**",
+    "hyperframes/**",
+    "tools/**",
+    "video-core/**"
+  ],
+  "allowedWritePaths": [
+    "agent-harness/runs/**",
+    "agent-harness/fixtures/**",
+    "Airtical/**",
+    "content/**",
+    "hyperframes/**",
+    "presentation/scripts/**",
+    "presentation/public/generated/**",
+    "presentation/data/projects/**"
+  ],
+  "allowedCommands": [
+    "node",
+    "npm",
+    "npx"
+  ],
+  "redactEnvPatterns": [
+    "MINIMAX",
+    "API_KEY",
+    "TOKEN",
+    "SECRET"
+  ]
+}

@@ -1,0 +1,83 @@
+.subtitle-layer {
+  position: fixed;
+  left: 50%;
+  bottom: 34px;
+  z-index: 12;
+  width: min(1680px, calc(100vw - 160px));
+  transform: translateX(-50%);
+  pointer-events: none;
+  transition: bottom var(--dur-base) var(--ease-quart);
+}
+
+.subtitle-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  color: var(--text);
+  text-align: center;
+}
+
+.subtitle-text {
+  font-family: var(--font-display-cn);
+  font-size: 34px;
+  line-height: 1.32;
+  font-weight: 700;
+}
+
+html[data-caption-safe-stage="true"] .subtitle-layer {
+  left: var(--stage-left);
+  top: var(--caption-layer-top);
+  bottom: auto;
+  width: var(--stage-frame-width);
+  height: var(--caption-reserve-height);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  transform: none;
+  padding-top: var(--caption-subtitle-top-pad);
+}
+
+html[data-caption-safe-stage="true"] .subtitle-box {
+  width: 100%;
+  min-height: 0;
+  padding: 0 var(--caption-side-pad);
+}
+
+html[data-caption-safe-stage="true"] .subtitle-text {
+  max-width: var(--subtitle-max-width);
+  font-size: max(16px, var(--subtitle-font-size));
+  line-height: 1.22;
+}
+
+html[data-mobile-video-stage="true"] .subtitle-layer {
+  left: var(--stage-left);
+  top: var(--mobile-subtitle-top);
+  bottom: auto;
+  z-index: 12;
+  width: var(--stage-frame-width);
+  height: var(--mobile-subtitle-height);
+  transform: none;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+html[data-mobile-video-stage="true"] .subtitle-box {
+  width: 100%;
+  padding: 0 var(--mobile-subtitle-pad);
+  justify-content: center;
+}
+
+html[data-mobile-video-stage="true"] .subtitle-text {
+  max-width: var(--mobile-subtitle-max-width);
+  font-size: max(18px, var(--mobile-subtitle-font-size));
+  line-height: 1.22;
+  padding: 0.28em 0.7em;
+  background: rgba(22, 24, 18, 0.82);
+  border-top: var(--rule-w) var(--rule-style) var(--accent);
+  box-shadow: 0 14px 34px rgba(13, 15, 13, 0.36);
+}

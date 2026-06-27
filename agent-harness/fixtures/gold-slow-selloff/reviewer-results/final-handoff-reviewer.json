@@ -1,0 +1,17 @@
+{
+  "reviewerId": "final-handoff-reviewer",
+  "stage": "agent_handoff",
+  "mode": "read_only",
+  "status": "pass",
+  "reviewMode": "fixture_only",
+  "productionEligible": false,
+  "evidence": [
+    "agent-harness/fixtures/gold-slow-selloff/content/cues.json",
+    "agent-harness/fixtures/gold-slow-selloff/content/tts-task.json",
+    "agent-harness/fixtures/gold-slow-selloff/hyperframes/index.html"
+  ],
+  "findings": [],
+  "requiredFixes": [],
+  "summary": "Fixture-only reviewer result for committed-offline regression. This validates reviewer-result handling but is not production approval.",
+  "generatedAt": "2026-06-27T00:00:00.000Z"
+}

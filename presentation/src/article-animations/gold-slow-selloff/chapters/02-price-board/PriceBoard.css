@@ -1,0 +1,137 @@
+.gss-pb-scene {
+  color: var(--text);
+}
+
+.gss-pb-window {
+  position: absolute;
+  left: var(--content-window-x);
+  top: var(--content-window-y);
+  width: var(--content-window-width);
+  height: var(--content-window-height);
+  display: flex;
+  flex-direction: column;
+  padding: 42px 48px 168px;
+  z-index: 3;
+}
+
+.gss-pb-head {
+  padding-top: 42px;
+}
+
+.gss-pb-head .kicker {
+  color: var(--accent);
+}
+
+.gss-pb-head h2 {
+  margin: 16px 0 0;
+  font-size: 68px;
+  line-height: 1.12;
+}
+
+.gss-pb-stack {
+  display: grid;
+  gap: 16px;
+  margin-top: 38px;
+}
+
+.gss-pb-row {
+  min-height: 122px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px 18px;
+  align-items: baseline;
+  padding: 22px 24px;
+  opacity: 0.22;
+  transform: translateX(34px);
+  transition:
+    opacity 650ms var(--ease-quart),
+    transform 650ms var(--ease-quart),
+    background 650ms var(--ease-quart);
+}
+
+.gss-pb-row.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.gss-pb-row.is-break {
+  background: var(--accent-soft);
+}
+
+.gss-pb-row strong {
+  color: var(--accent);
+  font-family: var(--font-display-en);
+  font-style: italic;
+  font-size: 72px;
+  font-weight: 400;
+  line-height: 0.9;
+  font-variant-numeric: tabular-nums;
+}
+
+.gss-pb-row em {
+  grid-column: 1 / -1;
+  color: var(--text-2);
+  font-family: var(--font-body);
+  font-size: 24px;
+  font-style: normal;
+}
+
+.gss-pb-close {
+  margin-top: auto;
+  min-height: 96px;
+  display: grid;
+  place-items: center;
+  padding: 0 26px;
+  background: var(--surface-3);
+  border-top: var(--bw-4) solid var(--accent);
+  color: var(--text);
+  font-size: 34px;
+  font-weight: 800;
+  text-align: center;
+  opacity: 0;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(22px)
+    scale(var(--collision-scale));
+  transform-origin: var(--collision-origin, bottom center);
+  transition: opacity 680ms var(--ease-quart);
+}
+
+.gss-pb-close.is-visible {
+  opacity: 1;
+  transform:
+    translate(var(--collision-x), var(--collision-y))
+    translateY(0)
+    scale(var(--collision-scale));
+}
+
+.gss-pb-drop {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.gss-pb-drop path {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 8;
+  stroke-linecap: square;
+  opacity: 0.78;
+  animation: gss-pb-draw 1500ms var(--ease-quart) both;
+}
+
+.gss-pb-drop circle {
+  fill: var(--surface);
+  stroke: var(--accent);
+  stroke-width: 5;
+}
+
+.gss-pb-drop .is-end {
+  fill: var(--accent);
+}
+
+@keyframes gss-pb-draw {
+  from { stroke-dasharray: 0 2400; }
+  to { stroke-dasharray: 2400 0; }
+}
